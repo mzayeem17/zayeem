@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mzayeem17.github.io/zayeem/sitemap.xml

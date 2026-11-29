@@ -1,7 +1,7 @@
-# Zayeem
+# Zayeem portfolio
 
-Personal portfolio covering publisher monetization, CTV, ad operations and AI-assisted workflows.
+Public GitHub Pages build of the latest Signal Studio portfolio.
 
-[Live portfolio](https://mzayeem17.github.io/zayeem/)
+Live site: https://mzayeem17.github.io/zayeem/
 
-GitHub Pages publishes the root of main. The site uses static HTML, CSS and JavaScript.
+The editable Astro source is in the local `signal-studio/.sites-checkout` project. This repository serves the generated static files from `main` at the root. Links and canonical URLs are adjusted for the `/zayeem/` Pages path.
