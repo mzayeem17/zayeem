@@ -2,6 +2,7 @@
 title: "Programmatic vs direct-sold ads in Google Ad Manager"
 description: "How direct campaigns, programmatic deals and the open auction differ in price, control and effort, and how to make them compete instead of block each other."
 category: "Ad stack"
+topics: ["GAM", "General"]
 kind: "Explainer"
 order: 82
 draft: false

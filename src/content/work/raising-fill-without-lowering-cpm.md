@@ -2,6 +2,7 @@
 title: "Raising fill without giving up CPM"
 description: "A publisher had strong open-market CPMs but too many unsold impressions. A Prebid setup change captured them without lowering prices."
 category: "Header bidding"
+topics: ["Yield", "Display"]
 kind: "Case study"
 order: 14
 draft: true

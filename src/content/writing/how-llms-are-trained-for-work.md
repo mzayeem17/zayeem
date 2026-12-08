@@ -2,6 +2,7 @@
 title: "What LLM training means for people using AI at work"
 description: "Pretraining makes a document completer; fine-tuning makes an assistant with habits. Knowing where the habits come from tells you when to trust the output, plus a simple framework for working with AI."
 category: "AI"
+topics: ["General"]
 kind: "Explainer"
 order: 72
 draft: false

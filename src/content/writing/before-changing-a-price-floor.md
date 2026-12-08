@@ -2,6 +2,7 @@
 title: "Before changing a price floor"
 description: "Higher eCPM, lower revenue? Check how much demand you lost before raising the floor again."
 category: "Yield"
+topics: ["Yield"]
 kind: "Field note"
 reviewedAt: 2026-12-01
 socialImage: "/images/social/before-changing-a-price-floor.webp"

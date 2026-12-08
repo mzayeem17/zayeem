@@ -1,0 +1,149 @@
+---
+import Icon from './Icon.astro';
+import { getCollection } from 'astro:content';
+import { topics, topicByLabel, projectByRepo, github, type Topic } from '../lib/topics';
+
+interface Props { active?: Topic }
+const { active } = Astro.props;
+
+const visible = ({ data }: any) => !data.draft || process.env.SHOW_DRAFTS === '1';
+const byOrder = (a: any, b: any) => a.data.order - b.data.order;
+const studies = (await getCollection('work', visible)).sort(byOrder).map((e) => ({ e, type: 'case-study', path: 'work' }));
+const articles = (await getCollection('writing', visible)).sort(byOrder).map((e) => ({ e, type: 'article', path: 'writing' }));
+const everything = [...studies, ...articles];
+const inTopic = (item: any, t: Topic) => (item.e.data.topics || []).includes(t.label);
+const entries = active ? everything.filter((item) => inTopic(item, active)) : everything;
+const counts = Object.fromEntries(topics.map((t) => [t.slug, everything.filter((item) => inTopic(item, t)).length]));
+const studyCount = entries.filter((i) => i.type === 'case-study').length;
+const articleCount = entries.length - studyCount;
+const tools = active ? active.tools.map(projectByRepo).filter(Boolean) : [];
+---
+<header class="page-header insights-header">
+  {active ? (
+    <>
+      <p class="eyebrow"><a href="/insights/">INSIGHTS</a> / <span>TOPIC</span></p>
+      <h1>{active.name}.</h1>
+      <p class="intro">{active.blurb}</p>
+      <p class="insights-tally">{articleCount} {articleCount === 1 ? 'article' : 'articles'}{studyCount > 0 && <> · {studyCount} {studyCount === 1 ? 'case study' : 'case studies'}</>}{tools.length > 0 && <> · {tools.length} open source {tools.length === 1 ? 'tool' : 'tools'}</>}</p>
+    </>
+  ) : (
+    <>
+      <p class="eyebrow">INSIGHTS</p>
+      <h1>From the work.</h1>
+      <p class="intro">Articles on how ad tech works and case studies on what I’ve worked on. Pick a topic, filter by type, or search for the question you have.</p>
+      <p class="insights-tally">{articles.length} articles · {studies.length} case studies · {topics.length} topics</p>
+    </>
+  )}
+</header>
+
+<div class="insights-toolbar" id="browse">
+  <nav class="topic-nav" aria-label="Browse insights by topic">
+    <a href="/insights/" aria-current={active ? undefined : 'page'}>All <span>{everything.length}</span></a>
+    {topics.map((t) => (
+      <a href={`/insights/${t.slug}/`} aria-current={active?.slug === t.slug ? 'page' : undefined}><Icon name={t.icon} />{t.label} <span>{counts[t.slug]}</span></a>
+    ))}
+  </nav>
+  <div class="insights-controls" data-insights-controls hidden>
+    <div class="type-toggle" role="group" aria-label="Show">
+      <button type="button" data-type="all" aria-pressed="true">Everything <span>{entries.length}</span></button>
+      <button type="button" data-type="article" aria-pressed="false" hidden={articleCount === 0}>Articles <span>{articleCount}</span></button>
+      <button type="button" data-type="case-study" aria-pressed="false" hidden={studyCount === 0}>Case studies <span>{studyCount}</span></button>
+    </div>
+    <label class="insights-search"><Icon name="magnifying-glass" /><span class="sr-only">Search insights</span><input id="insights-search" type="search" placeholder={active ? `Search ${active.label}` : 'Search, e.g. floors, VAST, Prebid'} autocomplete="off" /></label>
+  </div>
+</div>
+
+{!active && (
+  <section class="topic-directory" aria-labelledby="topic-directory-heading">
+    <h2 id="topic-directory-heading" class="sr-only">Topics</h2>
+    {topics.map((t) => {
+      const sample = everything.filter((item) => inTopic(item, t)).slice(0, 3);
+      return (
+        <a class="topic-tile" href={`/insights/${t.slug}/`}>
+          <span class="topic-tile-top"><Icon name={t.icon} /><span>{counts[t.slug]} pieces</span></span>
+          <h3>{t.name}</h3>
+          <p>{t.blurb}</p>
+          <ul>{sample.map((item) => <li>{item.e.data.title}</li>)}</ul>
+          <span class="topic-tile-cta">Browse {t.label} <Icon /></span>
+        </a>
+      );
+    })}
+  </section>
+)}
+
+<section class="insights-list" aria-labelledby="insights-list-heading">
+  <div class="insights-list-head">
+    <h2 id="insights-list-heading">{active ? `Everything on ${active.label}` : 'Everything'}</h2>
+    <p class="filter-status" role="status" aria-live="polite" data-insights-status>{entries.length} pieces</p>
+  </div>
+  <ol class="insight-cards">
+    {entries.map((item) => {
+      const d = item.e.data;
+      const search = [d.title, d.description, d.category, d.kind, ...(d.topics || [])].join(' ').toLowerCase();
+      return (
+        <li class={`insight-card insight-card--${item.type}`} data-type={item.type} data-search={search}>
+          <p class="eyebrow"><span>{item.type === 'case-study' ? 'CASE STUDY' : 'ARTICLE'}</span> · {d.kind}</p>
+          <h3><a href={`/${item.path}/${item.e.id}/`}>{d.title}</a></h3>
+          <p>{d.description}</p>
+          <ul class="topic-tags" aria-label="Topics">
+            {(d.topics || []).map((label: string) => {
+              const t = topicByLabel(label)!;
+              return <li><a href={`/insights/${t.slug}/`} aria-current={active?.slug === t.slug ? 'true' : undefined}>{label}</a></li>;
+            })}
+          </ul>
+        </li>
+      );
+    })}
+  </ol>
+  <div class="insights-empty" data-insights-empty hidden>
+    <h3>Nothing matches that yet.</h3>
+    <p>Try a shorter word, switch to Everything, or <a href="/insights/">browse all topics</a>. If it’s a question you’d like answered, <a href="/contact/">ask me</a>.</p>
+  </div>
+</section>
+
+{tools.length > 0 && (
+  <section class="topic-tools" aria-labelledby="topic-tools-heading">
+    <div class="section-heading"><div><p class="eyebrow">OPEN SOURCE / {active!.label.toUpperCase()}</p><h2 id="topic-tools-heading">Tools I built for this.</h2></div><a class="text-link" href="/lab/#open-source">All open source projects <Icon /></a></div>
+    <div class="builds-grid">
+      {tools.map((p) => (
+        <article class="build-card"><div class="build-card-top"><Icon name={p!.icon} /><span class="build-status">{p!.stack}</span></div><p class="eyebrow">{p!.tag.toUpperCase()}</p><h3>{p!.name}</h3><p>{p!.text}</p><a class="text-link" href={github(p!.repo)} target="_blank" rel="noopener noreferrer">{p!.repo} on GitHub <Icon name="github-logo" /></a></article>
+      ))}
+    </div>
+  </section>
+)}
+
+<script>
+  const controls = document.querySelector<HTMLElement>('[data-insights-controls]');
+  const input = document.querySelector<HTMLInputElement>('#insights-search');
+  const cards = [...document.querySelectorAll<HTMLElement>('.insight-card')];
+  const status = document.querySelector<HTMLElement>('[data-insights-status]');
+  const empty = document.querySelector<HTMLElement>('[data-insights-empty]');
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('.type-toggle button')];
+  document.querySelector<HTMLElement>('.topic-nav a[aria-current="page"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+  if (controls && input) {
+    controls.hidden = false;
+    const params = new URLSearchParams(location.search);
+    let type = ['article', 'case-study'].includes(params.get('type') || '') ? params.get('type')! : 'all';
+    input.value = params.get('q') || '';
+    const apply = () => {
+      const terms = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      for (const card of cards) {
+        const ok = (type === 'all' || card.dataset.type === type) && terms.every((t) => card.dataset.search!.includes(t));
+        card.hidden = !ok;
+        if (ok) shown++;
+      }
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.type === type)));
+      if (status) status.textContent = shown === cards.length ? `${cards.length} pieces` : `Showing ${shown} of ${cards.length}`;
+      if (empty) empty.hidden = shown > 0;
+      const next = new URLSearchParams();
+      if (type !== 'all') next.set('type', type);
+      if (input.value.trim()) next.set('q', input.value.trim());
+      const qs = next.toString();
+      history.replaceState(null, '', `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`);
+    };
+    buttons.forEach((b) => b.addEventListener('click', () => { type = b.dataset.type!; apply(); }));
+    input.addEventListener('input', apply);
+    apply();
+  }
+</script>

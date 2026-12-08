@@ -2,6 +2,7 @@
 title: "Ad ops interview questions, with worked answers"
 description: "Scenario questions on refresh, lazy load, unfilled vs unrendered, IPV and Prebid key-values that come up in ad ops and yield interviews, with the reasoning a good answer shows."
 category: "Career"
+topics: ["General", "Ad ops", "GAM"]
 kind: "Guide"
 order: 94
 draft: false

@@ -2,6 +2,7 @@
 title: "SQL for programmatic analysis: ten queries that answer real questions"
 description: "The queries I reach for when revenue moves: CPM calculated correctly, revenue by partner, mix shifts, hour-of-day patterns, floor buckets and more. Standard SQL against a daily reporting table."
 category: "Analysis"
+topics: ["Ad ops", "General"]
 kind: "How-to"
 order: 70
 draft: false

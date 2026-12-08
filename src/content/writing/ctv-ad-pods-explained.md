@@ -2,6 +2,7 @@
 title: "Ad pods explained: structured, dynamic and hybrid"
 description: "An ad pod is a CTV ad break. How the three pod types work, which metrics fit each, and the OpenRTB 2.6 fields that make pods work programmatically."
 category: "CTV"
+topics: ["CTV", "Video"]
 kind: "Explainer"
 order: 62
 draft: false

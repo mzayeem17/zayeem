@@ -2,6 +2,7 @@
 title: "Should a video publisher add Prebid? Modelling the upside first"
 description: "A global streaming publisher ran video through tag-based partners. Before any build work, I modelled what Prebid would add after cannibalisation: 16–20% more revenue."
 category: "Header bidding"
+topics: ["Yield", "Video", "CTV"]
 kind: "Case study"
 order: 13
 draft: true

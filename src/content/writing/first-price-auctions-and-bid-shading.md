@@ -2,6 +2,7 @@
 title: "First-price auctions and bid shading: what publishers need to know"
 description: "In a first-price auction the winner pays what they bid, so buyers bid less than the impression is worth to them. Why that happens, when it hurts publishers, and what you can actually do."
 category: "Auctions"
+topics: ["Yield", "General"]
 kind: "Explainer"
 order: 28
 draft: false

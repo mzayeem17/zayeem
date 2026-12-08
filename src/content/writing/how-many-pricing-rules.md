@@ -2,6 +2,7 @@
 title: "How many pricing rules does a publisher need?"
 description: "Most publishers can run a clean, effective Google Ad Manager pricing-rule setup in under 50 rules. Here is how to decide what earns its own rule."
 category: "Yield"
+topics: ["GAM", "Yield"]
 kind: "Explainer"
 order: 10
 draft: true

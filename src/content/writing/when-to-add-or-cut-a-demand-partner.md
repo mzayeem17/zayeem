@@ -2,6 +2,7 @@
 title: "When to add a demand partner, and when to cut one"
 description: "Every partner adds requests, latency and admin. How to judge a new partner's value in its first weeks, and the signs that an existing one should go."
 category: "Partner ops"
+topics: ["Ad ops", "Yield"]
 kind: "Field note"
 order: 81
 draft: false

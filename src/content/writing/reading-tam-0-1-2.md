@@ -2,6 +2,7 @@
 title: "Reading Amazon TAM's 0, 1 and 2 values"
 description: "When the amznbid key-value shows 0, 1 or 2 instead of a price, it is telling you whether Amazon was asked, timed out or didn't bid. How to report on it and what to do about each."
 category: "Header bidding"
+topics: ["Ad ops", "Display"]
 kind: "How-to"
 order: 23
 draft: true

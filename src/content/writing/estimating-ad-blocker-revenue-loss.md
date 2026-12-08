@@ -2,6 +2,7 @@
 title: "How much revenue do ad blockers cost a publisher?"
 description: "A simple way to estimate the revenue lost to readers using ad blockers, what the latest usage data says, and the recovery options that don't drive readers away."
 category: "Audits"
+topics: ["Yield", "Display"]
 kind: "How-to"
 order: 41
 draft: false

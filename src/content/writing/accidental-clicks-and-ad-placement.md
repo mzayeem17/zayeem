@@ -2,6 +2,7 @@
 title: "Accidental clicks: why ads next to buttons cost more than they earn"
 description: "Placing ads beside navigation or pagination raises CTR for a while, then brings policy violations, clawbacks and buyers who stop bidding. What to avoid and how to check a layout."
 category: "Page experience"
+topics: ["Display", "Ad ops"]
 kind: "Explainer"
 order: 32
 draft: false

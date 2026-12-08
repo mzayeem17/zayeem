@@ -2,6 +2,7 @@
 title: "Switching native partners tripled native revenue"
 description: "A publisher's native widget was underperforming. Comparing partners on revenue per thousand page views, and moving to a better fit, tripled that line of revenue."
 category: "Formats"
+topics: ["Yield", "Display"]
 kind: "Case study"
 order: 18
 draft: true

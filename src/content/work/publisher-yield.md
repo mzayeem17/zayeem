@@ -2,6 +2,7 @@
 title: "Improving publisher yield across two portfolios"
 description: "Coordinating pricing, demand, and delivery work across enterprise and mid-tier publishers."
 category: "Yield"
+topics: ["Yield", "Display"]
 kind: "Case study"
 reviewedAt: 2026-12-01
 socialImage: "/images/social/publisher-yield.webp"

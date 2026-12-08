@@ -2,6 +2,7 @@
 title: "One purchase. Not six."
 description: "How I built Spendwise to reconcile order updates, refunds, and conflicting totals before counting spend."
 category: "AI & operations"
+topics: ["General"]
 kind: "Case study"
 order: 2
 publishedAt: 2026-12-01

@@ -2,6 +2,7 @@
 title: "Optimized floors and bidder-specific floors in Google Ad Manager"
 description: "What Google's optimized floor prices do, what they override, and how the old 'AdX multiplier' idea works now that bidder-specific floors are back."
 category: "Yield"
+topics: ["GAM", "Yield"]
 kind: "Explainer"
 order: 14
 draft: false

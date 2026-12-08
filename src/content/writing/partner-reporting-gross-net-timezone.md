@@ -2,6 +2,7 @@
 title: "Before you reconcile partner revenue: gross, net, time zone and currency"
 description: "Most 'discrepancies' between your ad server and a demand partner are definitions, not missing money. The questions to settle with every partner before the first report arrives."
 category: "Reporting"
+topics: ["Ad ops"]
 kind: "Checklist"
 order: 50
 draft: false

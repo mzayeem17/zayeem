@@ -2,6 +2,7 @@
 title: "How a CTV ad request flows through an SSP ad server"
 description: "From cue point to stitched ad: what happens when a streaming app hits an ad break, and how tiers and priorities decide which demand gets the first chance."
 category: "CTV"
+topics: ["CTV", "Video", "SpringServe", "Ad ops"]
 kind: "Explainer"
 order: 64
 draft: false

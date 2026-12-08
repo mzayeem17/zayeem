@@ -2,6 +2,7 @@
 title: "Why did CPM go up but revenue go down?"
 description: "Break revenue into requests, fill and CPM, and most 'mysterious' revenue changes explain themselves. A worked decomposition and the questions to ask next."
 category: "Reporting"
+topics: ["Yield", "Ad ops"]
 kind: "Explainer"
 order: 51
 draft: false

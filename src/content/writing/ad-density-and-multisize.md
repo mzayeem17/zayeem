@@ -2,6 +2,7 @@
 title: "Ad density, multi-size slots and sticky units"
 description: "How many ad slots a page should carry, why letting a slot accept several sizes raises competition, and how to add a sticky unit without breaking the Better Ads Standards."
 category: "Page experience"
+topics: ["Display", "Yield"]
 kind: "Explainer"
 order: 31
 draft: false

@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import InsightsBrowser from '../../components/InsightsBrowser.astro';
+import { topics, type Topic } from '../../lib/topics';
+export function getStaticPaths() {
+  return topics.map((topic) => ({ params: { topic: topic.slug }, props: { topic } }));
+}
+const { topic } = Astro.props as { topic: Topic };
+---
+<Base title={`${topic.name} insights | Zayeem`} active="Insights" description={`${topic.name} articles and case studies by Zayeem. ${topic.blurb}`}>
+<div class="wrap"><InsightsBrowser active={topic} /></div>
+</Base>

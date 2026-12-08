@@ -2,6 +2,7 @@
 title: "Video yield in Google Ad Manager: ad rules, pods, floors and demand mix"
 description: "The levers that decide how much a video player earns in Google Ad Manager: ad rules, optimized pods, video-specific pricing rules, header bidding for video, and the balance between direct and programmatic."
 category: "Video"
+topics: ["Video", "GAM", "Yield"]
 kind: "Explainer"
 order: 66
 draft: false

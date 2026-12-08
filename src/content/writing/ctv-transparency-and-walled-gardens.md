@@ -2,6 +2,7 @@
 title: "Transparency and walled gardens in CTV"
 description: "Why CTV buyers often can't see what they're buying, how walled gardens and thin bid requests make it worse, and what sellers can send to earn higher bids."
 category: "CTV"
+topics: ["CTV", "General"]
 kind: "Explainer"
 order: 68
 draft: false

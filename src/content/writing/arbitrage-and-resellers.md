@@ -2,6 +2,7 @@
 title: "Intermediaries aren't the problem; incentives are"
 description: "Ad networks, resellers and arbitrage get blamed for most of programmatic's waste. Some add real value. How to tell which, from the publisher's side."
 category: "Supply chain"
+topics: ["Ad ops", "General"]
 kind: "Opinion"
 order: 44
 draft: true

@@ -2,6 +2,7 @@
 title: "Lazy loading ads: what it changes and how to set the distance"
 description: "Lazy loading waits to request an ad until the reader is close to it. How the fetch distance trades impressions against viewability, which slots need it, and how to check a live page."
 category: "Page experience"
+topics: ["Display", "Yield"]
 kind: "Explainer"
 order: 30
 draft: false

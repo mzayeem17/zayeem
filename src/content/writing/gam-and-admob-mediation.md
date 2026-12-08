@@ -2,6 +2,7 @@
 title: "How app mediation works in Google Ad Manager and AdMob"
 description: "Yield groups, mediation chains and bidding: how Google ranks ad networks on an app request, and a setup checklist for adding a network SDK."
 category: "Apps"
+topics: ["GAM", "Ad ops"]
 kind: "Explainer"
 order: 83
 draft: false

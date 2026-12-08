@@ -2,6 +2,7 @@
 title: "How do you test a price floor change?"
 description: "Pre/post analysis versus a true A/B split: how each works, where each misleads, and a test plan I would trust."
 category: "Yield"
+topics: ["Yield", "GAM"]
 kind: "Explainer"
 order: 13
 draft: false

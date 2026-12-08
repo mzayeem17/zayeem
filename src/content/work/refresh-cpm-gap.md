@@ -2,6 +2,7 @@
 title: "Closing the CPM gap on refreshed ad inventory"
 description: "Refreshed impressions were earning far less than first loads, mostly because one buyer priced them down. Opening them up to more header-bidding competition narrowed the gap."
 category: "Page experience"
+topics: ["Yield", "Display", "GAM"]
 kind: "Case study"
 order: 15
 draft: true

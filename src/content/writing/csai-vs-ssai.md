@@ -2,6 +2,7 @@
 title: "CSAI vs SSAI: how video ads get into the stream"
 description: "Client-side ad insertion asks for ads from the viewer's device; server-side insertion stitches them into the stream before it arrives. How each works, the trade-offs, and how to choose."
 category: "CTV"
+topics: ["Video", "CTV", "SpringServe"]
 kind: "Explainer"
 order: 61
 draft: false

@@ -2,6 +2,7 @@
 title: "Finding the refresh interval with a live test"
 description: "Instead of copying a common setting, a publisher tested refresh intervals on real traffic and chose the one that earned the most per page view."
 category: "Page experience"
+topics: ["Yield", "Display"]
 kind: "Case study"
 order: 16
 draft: true
