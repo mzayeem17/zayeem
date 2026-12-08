@@ -51,3 +51,15 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 28 | writing/outstream-video-and-native-widgets.md | Article | None (examples synthetic) | — |
 | 29 | work/switching-native-partners.md | Case study | "About 3×" native revenue | Partner names removed |
 | 49 | work/video-player-partner-test.md | Case study | None | Written early because article 28 links to it. **Ask:** any CPM uplift figure? |
+
+## Theme 4: audits and supply-chain trust
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 30 | writing/publisher-monetisation-audit-checklist.md | Article | Default audit assumptions ($1.00 desktop / $0.80 mobile US CPM, 60% fill, 55% viewability) from your audit process | Prebid version and timeout thresholds were left general because "above 8.4" and "1,500 ms" are out of date |
+| 31 | work/what-five-site-audits-found.md | Case study | ads.txt score range (~3–8.9 vs 8.5–9.2), "about 70% of bids timed out", monthly estimate ranges | All five sites anonymised by type. These were outside-in prospect audits; confirm you're comfortable describing them. |
+| 32 | writing/estimating-ad-blocker-revenue-loss.md | Article | None (example synthetic) | The consent-wall vendor named in your doc is not mentioned |
+| 33 | writing/why-ssps-reject-domains.md | Article | None | — |
+| 34 | — | — | — | Skipped: ads.txt / sellers.json / schain are already covered by the OpenAds follow-up drafts |
+| 35 | writing/spo-from-the-publisher-side.md | Article | None | Cites a public AdExchanger column (a publisher that cut about 40% of SSPs) |
+| 36 | writing/arbitrage-and-resellers.md | Article | None | Opinion piece; check you agree with the stance |
