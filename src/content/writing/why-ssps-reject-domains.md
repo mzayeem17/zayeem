@@ -4,7 +4,7 @@ description: "New domains get rejected by demand partners for a short list of re
 category: "Supply chain"
 kind: "How-to"
 order: 42
-draft: true
+draft: false
 faq:
   - q: "Why would an SSP reject my website?"
     a: "The usual reasons are a missing or incorrect ads.txt line, invalid traffic concerns, restricted content, a mismatch between your traffic geography and the partner's demand, or a domain that's too new or too small."

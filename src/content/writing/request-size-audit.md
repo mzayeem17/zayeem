@@ -4,7 +4,7 @@ description: "A request-size audit finds sizes with no header-bidding demand and
 category: "Header bidding"
 kind: "How-to"
 order: 24
-draft: true
+draft: false
 faq:
   - q: "What is a request-size audit?"
     a: "A check that every ad size your pages request has demand from every channel you expect (direct, Ad Exchange, Prebid, Amazon, Open Bidding), and that header bidders return bids in sizes the slot can actually show."

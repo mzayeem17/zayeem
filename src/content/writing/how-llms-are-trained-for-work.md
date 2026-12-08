@@ -4,7 +4,7 @@ description: "Pretraining makes a document completer; fine-tuning makes an assis
 category: "AI"
 kind: "Explainer"
 order: 72
-draft: true
+draft: false
 faq:
   - q: "How is a large language model trained?"
     a: "In two broad stages. Pretraining teaches it to predict the next piece of text across a huge amount of data. Fine-tuning then teaches it to act as an assistant, using examples and human judgments of good responses."

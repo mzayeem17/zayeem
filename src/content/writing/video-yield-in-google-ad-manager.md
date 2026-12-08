@@ -4,7 +4,7 @@ description: "The levers that decide how much a video player earns in Google Ad 
 category: "Video"
 kind: "Explainer"
 order: 66
-draft: true
+draft: false
 faq:
   - q: "What are video ad rules in Google Ad Manager?"
     a: "Settings, available in Ad Manager 360, that control when ads play in video content: pre-roll, mid-roll and post-roll, and how breaks are built. Standard rules apply to one stream; session rules apply across streams for pre-rolls."
@@ -39,7 +39,7 @@ See [ad pods explained](/writing/ctv-ad-pods-explained/) for structured vs dynam
 - Give video **its own pricing rules**; never share display floors.
 - Separate **skippable and non-skippable**, and consider separate rules by **minimum duration**.
 - In pods, floors apply to the combined CPM of the pod in apps.
-- Revisit at year end like display. See [how often to update floors](/writing/how-often-to-update-price-floors/).
+- Revisit at year end like display.
 
 ## 4. Header bidding for video
 

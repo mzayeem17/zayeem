@@ -4,7 +4,7 @@ description: "Most 'discrepancies' between your ad server and a demand partner a
 category: "Reporting"
 kind: "Checklist"
 order: 50
-draft: true
+draft: false
 faq:
   - q: "What is the difference between gross and net revenue in ad reporting?"
     a: "Gross is what the buyer paid before the partner's revenue share. Net is what the publisher receives after it. Comparing one partner's gross with another's net makes a large false discrepancy."

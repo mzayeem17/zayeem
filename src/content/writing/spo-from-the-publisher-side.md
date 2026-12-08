@@ -4,7 +4,7 @@ description: "Buyers cut redundant paths to your inventory. What SPO means for p
 category: "Supply chain"
 kind: "Explainer"
 order: 43
-draft: true
+draft: false
 faq:
   - q: "What is supply path optimisation (SPO)?"
     a: "The practice, mostly by buyers, of choosing fewer, more direct and cheaper paths to the same inventory, instead of buying the same impression through many intermediaries."
@@ -51,6 +51,6 @@ The same impression can reach a buyer through many routes: several SSPs, plus re
 - [ ] Reseller lines each have a reason to exist.
 - [ ] No single partner carries more than you'd be comfortable losing.
 
-Related: [Intermediaries aren't the problem; incentives are](/writing/arbitrage-and-resellers/)
+Related: [Why SSPs reject domains](/writing/why-ssps-reject-domains/)
 
 Sources: [IAB Tech Lab: sellers.json](https://iabtechlab.com/sellers-json/) · [IAB Tech Lab: SupplyChain object](https://iabtechlab.com/standards/openrtb/) · [AdExchanger: publisher SPO](https://www.adexchanger.com/the-sell-sider/publisher-supply-path-optimization-matters-the-question-is-to-whom/)

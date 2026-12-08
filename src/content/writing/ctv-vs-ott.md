@@ -4,7 +4,7 @@ description: "CTV is the screen; OTT is how the content arrives. Clear definitio
 category: "CTV"
 kind: "Explainer"
 order: 60
-draft: true
+draft: false
 faq:
   - q: "What is CTV?"
     a: "Connected TV: a television that streams content over the internet, either built in (a smart TV) or through an attached device such as a streaming stick, games console or set-top box."
@@ -60,7 +60,7 @@ In late 2025 IAB Tech Lab published a **CTV Ad Portfolio** defining six formats 
 
 - **Less signal in bid requests** about content and placement, so buyers struggle to judge quality. See [transparency in CTV](/writing/ctv-transparency-and-walled-gardens/).
 - **Ad insertion choices** that affect measurement and fraud risk. See [CSAI vs SSAI](/writing/csai-vs-ssai/).
-- **Ad pods**, which need different metrics. See [why fill rate misleads in CTV](/writing/ctv-fill-rate-misleads/).
+- **Ad pods**, which need different metrics. See [CTV ad pods explained](/writing/ctv-ad-pods-explained/).
 
 Related: [Ad pods explained](/writing/ctv-ad-pods-explained/)
 

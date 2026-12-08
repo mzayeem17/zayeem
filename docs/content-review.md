@@ -7,6 +7,26 @@ Rules followed: no client, company or person names; question-led headings; a dir
 
 For each piece: **Numbers to approve** lists every figure taken from your doc. Confirm each one is OK to publish in anonymised form, or tell me to swap it for a synthetic example.
 
+## Publishing status (QA pass, Dec 8 2026)
+
+**Live (42 articles).** Every article without unapproved figures, after a QA pass. Before going live:
+- Figures from your notes that you hadn't approved yet were taken out or swapped for neutral wording: bid-caching (15% internal uplift), prebid-timeout (8–10 partners, 590 ms audit), audit checklist (default CPM/fill/viewability assumptions), lazy-loading ($4,600/slot forecast), demand partner (<5% gap), daily CTV review (48 h, 200 QPS, 10% target), CTV pods (8-minute / 4×30 s / 90 s plan).
+- Fact fixes: Amazon's 10% APS fee now matches Amazon's Sept 2023 announcement; the price-priority example in programmatic-vs-direct now describes GAM priorities correctly.
+- Links to pieces that are still held were removed or pointed to live articles.
+
+**Held (7 articles), each relying on figures or claims that need your OK:**
+| File | Why held |
+|---|---|
+| writing/how-many-pricing-rules.md | Rule-count and traffic thresholds come from your notes |
+| writing/target-cpm-vs-hard-floor.md | Two-publisher year-end results table |
+| writing/how-often-to-update-price-floors.md | Uplift per cadence and a third publisher's results |
+| writing/sra-vs-non-sra.md | Two-site comparison data is the core evidence |
+| writing/ctv-fill-rate-misleads.md | CTV benchmarks (RPS, slot and impression rates). The strongest piece; approve the numbers first. |
+| writing/reading-tam-0-1-2.md | Amazon doesn't document the 0/1/2 codes publicly, so the article can't be verified |
+| writing/arbitrage-and-resellers.md | Opinion piece; needs you to confirm the stance |
+
+**Held (all 13 case studies).** These are claims about your own work. Most have open **Ask** items above (missing root cause, the change made, or the result), and the rest rely on unapproved figures. Answer the Asks or approve the numbers, and they can go live.
+
 ## Theme 1: floors and pricing rules
 
 | # | File | Type | Numbers to approve | Other checks |

@@ -4,7 +4,7 @@ description: "Three ways to bring more bidders into a Google Ad Manager auction.
 category: "Header bidding"
 kind: "Explainer"
 order: 20
-draft: true
+draft: false
 faq:
   - q: "What is the difference between Prebid and Open Bidding?"
     a: "Prebid is open-source header bidding: the auction runs in the browser (Prebid.js) or on your own server (Prebid Server) before the ad server call. Open Bidding is Google's server-to-server option: Ad Manager calls the exchanges itself, inside its own auction."
@@ -30,7 +30,7 @@ In a plain Google Ad Manager setup, Ad Exchange competes for remnant impressions
 | **How bids reach Ad Manager** | Key-values (e.g. `hb_pb`) matched to header-bidding line items | Amazon key-values (`amznbid`) matched to line items | No line items or on-page code; Ad Manager calls the partners |
 | **Latency** | Highest client-side; lower server-side | Low to moderate | Lowest |
 | **Control and transparency** | Highest: you choose adapters, timeouts, floors, analytics | Moderate | Lowest: reporting and billing run through Google |
-| **Fees** | Each SSP's own take | A 10% fee applies to Amazon DSP demand (since 2023) | Ad Manager takes a revenue share on top of each exchange's |
+| **Fees** | Each SSP's own take | A 10% fee is taken from Amazon demand bids (since September 2023) and from third-party SSP bids in UAM | Ad Manager takes a revenue share on top of each exchange's |
 | **Pricing rules apply?** | Through the line items | Through the line items | Yes, directly |
 | **Ad Manager protections (blocking) apply?** | Through the line items | Through the line items | Not the same way; check partner-side controls |
 
@@ -48,7 +48,7 @@ Avoid putting the **same partner in both** without checking. You pay for the dup
 
 - **Too many Prebid partners and a long timeout.** Revenue rises for a while and then falls as pages slow down. See [Prebid timeout and partner count](/writing/prebid-timeout-and-partner-count/).
 - **Missing line items or wrong price granularity**, so header bids are rounded down or can't win. See [price granularity](/writing/prebid-price-granularity/).
-- **Not reading Amazon's no-bid and timeout signals.** See [reading TAM 0/1/2](/writing/reading-tam-0-1-2/).
+- **Not reading Amazon's no-bid and timeout signals.** Check APS reporting for no-bid and timeout responses, and confirm what each code means with your Amazon contact.
 - **Assuming Open Bidding respects every protection.** Check the help pages for what applies.
 
 ## Glossary
@@ -58,4 +58,4 @@ Avoid putting the **same partner in both** without checking. You pay for the dup
 - **TAM / UAM:** Amazon's Transparent Ad Marketplace and Unified Ad Marketplace.
 - **Open Bidding:** Google's server-to-server bidding for third-party exchanges, formerly "Exchange Bidding in Dynamic Allocation" (EBDA).
 
-Sources: [Google: Open Bidding](https://support.google.com/admanager/answer/7128958?hl=en) · [Prebid.org documentation](https://docs.prebid.org/) · [Playwire: APS, TAM and UAM explained](https://www.playwire.com/blog/amazon-publisher-services-aps-explained-tam-uam-and-eligibility)
+Sources: [Google: Open Bidding](https://support.google.com/admanager/answer/7128958?hl=en) · [Prebid.org documentation](https://docs.prebid.org/) · [Amazon Ads: APS fee update (2023)](https://advertising.amazon.com/blog/amazon-publisher-services-update) · [Playwire: APS, TAM and UAM explained](https://www.playwire.com/blog/amazon-publisher-services-aps-explained-tam-uam-and-eligibility)

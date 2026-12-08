@@ -4,7 +4,7 @@ description: "Every partner adds requests, latency and admin. How to judge a new
 category: "Partner ops"
 kind: "Field note"
 order: 81
-draft: true
+draft: false
 faq:
   - q: "How do you measure a demand partner's value?"
     a: "By its unique contribution: revenue it wins that other partners wouldn't have won at a similar price. With log-level data you can measure it directly; without it, compare its revenue, CPM and share of impressions with others on the same inventory."
@@ -34,7 +34,7 @@ Two things matter in the first weeks:
 
 **Discrepancy**
 - Compare its numbers with your ad server by day, then by site, device and ad unit.
-- Expect a high gap for the first four or five days. It should fall **under about 5%** within a week or two, in the same time zone.
+- Expect a high gap for the first four or five days. It should settle to a **small, stable gap** within a week or two, compared in the same time zone. Agree the acceptable gap in the contract.
 - If it doesn't, raise it with the partner.
 
 ## Judging unique contribution

@@ -4,7 +4,7 @@ description: "The four video ad standards, what each does, which are current, an
 category: "Video"
 kind: "Explainer"
 order: 67
-draft: true
+draft: false
 faq:
   - q: "What is VAST?"
     a: "The Video Ad Serving Template: an XML format from IAB Tech Lab that tells a video player which ad to play, where its media files are, and which tracking URLs to call."

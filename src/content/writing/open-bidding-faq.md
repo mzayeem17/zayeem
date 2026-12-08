@@ -4,7 +4,7 @@ description: "How Open Bidding gets bids without line items or code on the page,
 category: "Header bidding"
 kind: "FAQ"
 order: 21
-draft: true
+draft: false
 faq:
   - q: "What is Google Open Bidding?"
     a: "Server-to-server bidding inside Google Ad Manager. Ad Manager sends bid requests to third-party exchanges you've enabled, and their bids compete with Ad Exchange and your line items in one unified auction."

@@ -4,7 +4,7 @@ description: "Yield groups, mediation chains and bidding: how Google ranks ad ne
 category: "Apps"
 kind: "Explainer"
 order: 83
-draft: true
+draft: false
 faq:
   - q: "What is mediation in mobile app advertising?"
     a: "Using one SDK to call several ad networks for the same ad request, so the app can fill from whichever network pays the most."

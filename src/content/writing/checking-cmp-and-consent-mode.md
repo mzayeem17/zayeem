@@ -4,7 +4,7 @@ description: "How to tell whether a site's consent banner is doing its job for a
 category: "Privacy"
 kind: "How-to"
 order: 92
-draft: true
+draft: false
 faq:
   - q: "What is a CMP?"
     a: "A consent management platform: the tool that shows the consent message, records the visitor's choices and passes them to ad and analytics tags in a standard format."

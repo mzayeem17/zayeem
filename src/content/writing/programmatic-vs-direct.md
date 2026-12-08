@@ -4,7 +4,7 @@ description: "How direct campaigns, programmatic deals and the open auction diff
 category: "Ad stack"
 kind: "Explainer"
 order: 82
-draft: true
+draft: false
 faq:
   - q: "What is the difference between programmatic and direct advertising?"
     a: "Direct advertising is sold through a negotiated agreement with an advertiser and trafficked as line items. Programmatic advertising is bought through automated systems, either in an open auction or through deals."
@@ -29,9 +29,9 @@ Preferred Deals and Private Auctions are grouped as **Private Marketplace (PMP)*
 
 ## Where programmatic and direct clash
 
-- **Non-guaranteed direct line items with priority over programmatic.** A price-priority line at $1 can block a $3 programmatic bid if it's set up wrongly.
+- **Direct lines at a higher priority than they deserve.** A $1 standard-priority line, or a network line whose value CPM is set higher than it really pays, can take impressions that a $3 programmatic bid would have won.
 - **House ads above paid demand.** A house line item at a higher priority than programmatic.
-- **Deals that never win.** Deal floors or targeting that don't match the inventory, so slots sell in the open auction at lower prices while a higher-paying deal sits idle. I wrote up [a case like this](/work/pmp-deals-losing-to-open-auction/).
+- **Deals that never win.** Deal floors or targeting that don't match the inventory, so slots sell in the open auction at lower prices while a higher-paying deal sits idle.
 
 ## An ad stack checklist
 

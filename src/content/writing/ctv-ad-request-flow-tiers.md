@@ -4,7 +4,7 @@ description: "From cue point to stitched ad: what happens when a streaming app h
 category: "CTV"
 kind: "Explainer"
 order: 64
-draft: true
+draft: false
 faq:
   - q: "How does a CTV ad request work?"
     a: "The player asks a server-side ad insertion service for the stream. At each cue point, that service calls the video ad server, which calls eligible demand, follows VAST wrappers to real media files, fills the pod and returns VAST. The service then stitches the ads into the stream."

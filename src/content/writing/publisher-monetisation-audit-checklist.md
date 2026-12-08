@@ -4,7 +4,7 @@ description: "A repeatable audit you can run on any ad-supported site from the o
 category: "Audits"
 kind: "Checklist"
 order: 40
-draft: true
+draft: false
 faq:
   - q: "What is a publisher monetisation audit?"
     a: "A structured review of how a site earns from ads: its ads.txt health, header-bidding setup, refresh and lazy loading, layout and ad density, ad-blocking loss, consent and page speed, with an estimate of the revenue each gap is costing."
@@ -46,7 +46,7 @@ Also worth noting: whether identity modules are installed, whether viewability m
 
 Use the traffic profile and conservative assumptions, and say so in the report.
 
-- **Base inputs:** page views, ad slots per page, fill (around 60% if unknown), viewability (around 55% if unknown), CPM by country and device (for example about $1.00 desktop and $0.80 mobile for US display as a starting point).
+- **Base inputs:** page views, ad slots per page, fill, viewability, and CPM by country and device. Use real data where you have it; where you don't, use conservative assumptions and label them.
 - **Refresh:** extra impressions from refreshing at the right interval × refresh CPM.
 - **Bid caching:** refreshed impressions × refresh CPM × an assumed uplift.
 - **Sticky unit:** page views × fill × CPM.
@@ -60,7 +60,7 @@ Give each check a 0 or 1 (or 0–2 for partial), then total it. The score is for
 
 ## What I usually find
 
-From audits of several large content sites (anonymised in [this write-up](/work/what-five-site-audits-found/)):
+On large content sites, the same issues come up again and again:
 
 - ads.txt scores well below the industry average because of duplicate DIRECT/RESELLER lines.
 - Bid caching off on sites that refresh.

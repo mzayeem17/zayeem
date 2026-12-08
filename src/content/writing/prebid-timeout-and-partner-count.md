@@ -4,7 +4,7 @@ description: "More bidders and longer timeouts raise revenue up to a point, then
 category: "Header bidding"
 kind: "Explainer"
 order: 27
-draft: true
+draft: false
 faq:
   - q: "How many Prebid bidders should a publisher use?"
     a: "There's no universal number. In audits, 8 to 10 well-chosen partners is usually where extra bidders stop adding much. Beyond that, overlapping demand and slower pages often cost more than they earn."
@@ -15,7 +15,7 @@ faq:
   - q: "How do I tell whether bids are timing out?"
     a: "Use a Prebid debugger on the page or your Prebid analytics to see which bidders respond after the timeout, and how often."
 ---
-**Short answer:** there's no magic number, but in audits I usually find **8 to 10 good partners** is enough, and a timeout that **most of your bids comfortably beat** is better than a long one that waits for stragglers. Prebid's own testing shows revenue rises with wait time up to a point and then drops ([Prebid.org](https://docs.prebid.org/overview/how-many-bidders-for-header-bidding)). Find that point on your site.
+**Short answer:** there's no magic number. A **smaller set of strong partners** usually beats a long list, and a timeout that **most of your bids comfortably beat** is better than a long one that waits for stragglers. Prebid's own testing shows revenue rises with wait time up to a point and then drops ([Prebid.org](https://docs.prebid.org/overview/how-many-bidders-for-header-bidding)). Find that point on your site.
 
 ## Why do more bidders and longer waits stop paying?
 
@@ -27,11 +27,11 @@ Prebid's testing found content load wasn't affected (bids are asynchronous), but
 
 ## What does a timeout problem look like?
 
-From an audit of a large news site:
+A typical pattern:
 
-- The timeout was set to **590 ms** with many partners. Several bidders responded after it, so their bids were lost on a large share of auctions.
-- Lengthening the timeout alone would have slowed every page to wait for partners that contributed little.
-- The recommendation was to **cut to 8–10 partners**, drop the slow and redundant ones, and then set the timeout from the response times of the partners that remained.
+- The timeout is short and the partner list is long. Several bidders respond after the cut-off, so their bids are lost on a large share of auctions.
+- Lengthening the timeout alone would slow every page to wait for partners that contribute little.
+- The better fix is to **trim the partner list**, drop the slow and redundant bidders, and then set the timeout from the response times of the partners that remain.
 
 ## How do I find the right settings?
 

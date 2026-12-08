@@ -4,7 +4,7 @@ description: "How many ad slots a page should carry, why letting a slot accept s
 category: "Page experience"
 kind: "Explainer"
 order: 31
-draft: true
+draft: false
 faq:
   - q: "What is the maximum ad density on mobile?"
     a: "Under the Better Ads Standards, ads taking up more than 30% of the vertical height of the main content on a mobile page count as a disruptive experience. Sticky and inline ads both count."

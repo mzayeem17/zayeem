@@ -4,7 +4,7 @@ description: "What each identity option is, what publishers actually control, an
 category: "Privacy"
 kind: "Explainer"
 order: 93
-draft: true
+draft: false
 faq:
   - q: "Is Chrome getting rid of third-party cookies?"
     a: "No. In October 2025 Google said Chrome would keep its current approach to third-party cookie choice and retired most Privacy Sandbox APIs, including Topics and Protected Audience."
@@ -40,7 +40,7 @@ In **October 2025**, Google said Chrome will keep its current approach to third-
 
 ## How identity affects CPM
 
-Identity **reduces uncertainty**. Buyers who can cap frequency and measure outcomes bid closer to their real value. You'll usually see the gap as a CPM difference between traffic with and without IDs (for example Chrome vs Safari, or signed-in vs not). Floor pricing should reflect it: separate rules for cookie-friendly and cookieless traffic. See [how many pricing rules you need](/writing/how-many-pricing-rules/).
+Identity **reduces uncertainty**. Buyers who can cap frequency and measure outcomes bid closer to their real value. You'll usually see the gap as a CPM difference between traffic with and without IDs (for example Chrome vs Safari, or signed-in vs not). Floor pricing should reflect it: separate rules for cookie-friendly and cookieless traffic.
 
 ## A short identity checklist
 

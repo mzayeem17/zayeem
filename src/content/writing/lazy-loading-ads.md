@@ -4,7 +4,7 @@ description: "Lazy loading waits to request an ad until the reader is close to i
 category: "Page experience"
 kind: "Explainer"
 order: 30
-draft: true
+draft: false
 faq:
   - q: "What is lazy loading for ads?"
     a: "Delaying an ad request until the reader is close to the slot, measured in pixels or viewports, instead of requesting every ad when the page loads."
@@ -34,7 +34,7 @@ googletag.setConfig({
 });
 ```
 
-These are Google's example values, not recommendations ([Google](https://developers.google.com/publisher-tag/guides/config-migration)). Note that with [SRA](/writing/sra-vs-non-sra/), all slots load together once the first one comes into range.
+These are Google's example values, not recommendations ([Google](https://developers.google.com/publisher-tag/guides/config-migration)). Note that with single request architecture (SRA), all slots load together once the first one comes into range.
 
 ## What changes when you change the distance?
 
@@ -61,9 +61,9 @@ Going from no lazy loading to lazy loading usually **cuts requests** (slots the 
 3. Measure the distance from that point to the slot with a page ruler extension. That's the effective offset.
 4. Check whether the page is SRA (one request for all slots); if so, per-slot lazy loading isn't happening.
 
-## A worked audit example
+## A worked example
 
-A content site had a top leaderboard, a sticky right rail and three in-content slots. In-content 2 and 3 loaded at about **800 px**. The top slot and rail didn't need lazy loading. Readers scrolled quickly on that template, and in-content 2 and 3 were often not ready when they arrived. Raising the offset to **1,000 px** for those two slots was estimated at roughly **$4,600 a month per slot**. That was a forecast to test, not a measured result.
+A content site had a top leaderboard, a sticky right rail and three in-content slots. In-content 2 and 3 loaded at about **800 px**. The top slot and rail didn't need lazy loading. Readers scrolled quickly on that template, and in-content 2 and 3 were often not ready when they arrived. Raising the offset to about **1,000 px** for those two slots was the change to test, measured on viewability, impressions per page view and revenue per page view.
 
 ## What to watch after a change
 
@@ -72,6 +72,6 @@ A content site had a top leaderboard, a sticky right rail and three in-content s
 - Impressions per page view.
 - Core Web Vitals, if you load more ads earlier.
 
-Related: [When does ad refresh actually help?](/writing/when-ad-refresh-helps/) · [SRA or non-SRA?](/writing/sra-vs-non-sra/)
+Related: [When does ad refresh actually help?](/writing/when-ad-refresh-helps/)
 
 Sources: [Google Publisher Tag: lazy loading](https://developers.google.com/publisher-tag/samples/lazy-loading) · [GPT config migration](https://developers.google.com/publisher-tag/guides/config-migration)

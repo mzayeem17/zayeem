@@ -4,7 +4,7 @@ description: "A repeatable before-standup routine for CTV and video supply: the 
 category: "CTV"
 kind: "How-to"
 order: 65
-draft: true
+draft: false
 faq:
   - q: "What should a CTV ad ops team check every day?"
     a: "Today versus the last seven days for supply sources and buyers, at both source and app-bundle level; new tags or endpoints that haven't gone live; top and dropped buyers; and bundles with no fill."
@@ -30,7 +30,7 @@ Flag any serving problem first (a source at zero, a buyer gone), then opportunit
 
 - List every tag or endpoint sent to partners recently.
 - Mark which have gone live.
-- Follow up on anything not live after **48 hours**.
+- Follow up on anything not live after **a couple of days**.
 
 ## 3. Review buyers
 
@@ -46,14 +46,14 @@ Flag any serving problem first (a source at zero, a buyer gone), then opportunit
 ## 5. Block dead bundles, carefully
 
 - Block bundles with **0% fill over the last seven days**.
-- **Duplicate the tag or endpoint at a low QPS cap** (for example 200 QPS) without the block, so new activity can still prove itself.
+- **Duplicate the tag or endpoint at a low QPS cap** without the block, so new activity can still prove itself.
 - **Edit existing lists** instead of stacking new block and allow lists on top of each other.
 - **Name lists clearly**: `Source – BL – date`, `Source – WL – date`.
 - Review blocked bundles **weekly**.
 
 ## 6. Bring three to five ideas to the call
 
-Each with the data behind it, for example: "Buyer X spends on bundle Y on source A but isn't targeting source B, which has the same bundle. Ask to add it." Aim the list at a concrete goal, such as a 10% revenue increase for the month.
+Each with the data behind it, for example: "Buyer X spends on bundle Y on source A but isn't targeting source B, which has the same bundle. Ask to add it." Aim the list at a concrete goal, such as a revenue target for the month.
 
 ## 7. After the call
 
@@ -64,4 +64,4 @@ Each with the data behind it, for example: "Buyer X spends on bundle Y on source
 
 Most CTV revenue loss is quiet: a tag that never went live, a bundle that stopped filling, a buyer who left without anyone noticing. A short daily routine catches these in a day instead of a month.
 
-Related: [Why fill rate misleads in CTV](/writing/ctv-fill-rate-misleads/) · [How a CTV ad request flows](/writing/ctv-ad-request-flow-tiers/)
+Related: [CTV ad pods explained](/writing/ctv-ad-pods-explained/) · [How a CTV ad request flows](/writing/ctv-ad-request-flow-tiers/)

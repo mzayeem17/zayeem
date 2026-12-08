@@ -4,7 +4,7 @@ description: "Client-side GTM runs tags in the browser; server-side GTM sends da
 category: "Analytics"
 kind: "Explainer"
 order: 90
-draft: true
+draft: false
 faq:
   - q: "What is the difference between client-side and server-side GTM?"
     a: "Client-side GTM loads tags in the visitor's browser and sends data straight to each vendor. Server-side GTM sends data from the browser to a tagging server you control, which then forwards it to vendors."

@@ -4,7 +4,7 @@ description: "Why CTV buyers often can't see what they're buying, how walled gar
 category: "CTV"
 kind: "Explainer"
 order: 68
-draft: true
+draft: false
 faq:
   - q: "What is a walled garden in CTV advertising?"
     a: "A closed ecosystem, usually a device or platform owner, that controls its own inventory, data and measurement, and sells mainly through its own tools. Buyers get reach but less transparency and flexibility."

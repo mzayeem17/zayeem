@@ -4,7 +4,7 @@ description: "Bid caching lets a losing header bid compete again on the next ref
 category: "Header bidding"
 kind: "Explainer"
 order: 25
-draft: true
+draft: false
 faq:
   - q: "What is bid caching in Prebid?"
     a: "Reusing a bid that lost one auction in a later auction for the same ad unit, until the bid's time-to-live runs out or it wins."
@@ -49,11 +49,11 @@ Use a simple model, then test:
 | Ad slots per page and refresh interval | The page itself |
 | Average time on page | Analytics |
 | Refresh and non-refresh CPM | Prebid analytics or the bids in a debugger |
-| Expected CPM uplift on refreshed impressions | Start with an assumption; I used about 15% from internal data |
+| Expected CPM uplift on refreshed impressions | Start with a conservative assumption, then replace it with your own test result |
 
 **Extra revenue per month** ≈ refreshed impressions × refresh CPM × uplift ÷ 1,000.
 
-Synthetic example: 40 million refreshed impressions a month at a $0.80 CPM with a 15% uplift ≈ **$4,800 a month**.
+Synthetic example: 40 million refreshed impressions a month at a $0.80 CPM with an assumed 10% uplift ≈ **$3,200 a month**.
 
 ## How do I check whether it's on?
 

@@ -4,7 +4,7 @@ description: "Client-side ad insertion asks for ads from the viewer's device; se
 category: "CTV"
 kind: "Explainer"
 order: 61
-draft: true
+draft: false
 faq:
   - q: "What is SSAI?"
     a: "Server-side ad insertion: ads are selected and stitched into the video stream on a server, so the viewer's device receives one continuous stream of content and ads."

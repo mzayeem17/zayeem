@@ -4,7 +4,7 @@ description: "Break revenue into requests, fill and CPM, and most 'mysterious' r
 category: "Reporting"
 kind: "Explainer"
 order: 51
-draft: true
+draft: false
 faq:
   - q: "How can CPM increase while revenue decreases?"
     a: "If fewer impressions are sold, a higher price per impression can still mean less money overall. That happens when floors rise, demand drops out, traffic falls or fill falls."

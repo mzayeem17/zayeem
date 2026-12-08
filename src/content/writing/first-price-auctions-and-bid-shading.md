@@ -4,7 +4,7 @@ description: "In a first-price auction the winner pays what they bid, so buyers 
 category: "Auctions"
 kind: "Explainer"
 order: 28
-draft: true
+draft: false
 faq:
   - q: "What is a first-price auction in programmatic advertising?"
     a: "An auction where the highest bidder wins and pays exactly what they bid. Google Ad Manager moved to a unified first-price auction in 2019."

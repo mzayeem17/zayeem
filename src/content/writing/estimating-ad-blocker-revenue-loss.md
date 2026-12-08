@@ -4,7 +4,7 @@ description: "A simple way to estimate the revenue lost to readers using ad bloc
 category: "Audits"
 kind: "How-to"
 order: 41
-draft: true
+draft: false
 faq:
   - q: "What share of internet users use ad blockers?"
     a: "GWI data for Q2 2024 put regular use at 21% of internet users across almost 60 countries, with another 10% using one occasionally. Regular use had fallen 15% since 2021. The share on a given site varies widely with its audience."

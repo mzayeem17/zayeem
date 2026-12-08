@@ -4,7 +4,7 @@ description: "An ad pod is a CTV ad break. How the three pod types work, which m
 category: "CTV"
 kind: "Explainer"
 order: 62
-draft: true
+draft: false
 faq:
   - q: "What is an ad pod?"
     a: "A group of ads played back to back in one break in streaming or connected TV, like a commercial break on linear TV."
@@ -13,7 +13,7 @@ faq:
   - q: "Which OpenRTB fields describe a dynamic pod?"
     a: "In OpenRTB 2.6, poddur sets the total seconds to fill, maxseq the maximum number of ads, rqddurs or minduration/maxduration the allowed lengths, and mincpmpersec a floor priced per second."
   - q: "How often should ad pods run?"
-    a: "A common starting point is a break about every eight minutes of content, with structured pods of up to four 30-second slots or dynamic pods of about 90 seconds. Tune it against viewer drop-off."
+    a: "Start from your content length and how viewers behave: decide how often breaks come and how long each pod runs, then test against completion rates and viewer drop-off."
 ---
 **Short answer:** an **ad pod** is an ad break in streaming TV. **Structured** pods fix the number and length of slots; **dynamic** pods fix only the total time and let buyers fill it; **hybrid** pods mix the two. Use **slot-based** metrics for structured pods and **time-based** metrics for dynamic ones.
 
@@ -37,7 +37,6 @@ faq:
 - **Time fill rate** = seconds filled ÷ seconds requested.
 - **Revenue per 10,000 seconds requested** = revenue ÷ seconds requested × 10,000.
 
-Why time-based metrics matter is a story of its own: [why fill rate misleads in CTV](/writing/ctv-fill-rate-misleads/).
 
 ## How do pods work in a bid request?
 
@@ -58,9 +57,9 @@ First and last positions in a pod are usually worth more, because viewers are mo
 
 ## A starting podding plan
 
-- **Frequency:** a break roughly every eight minutes of content.
-- **Structured length:** up to four 30-second slots.
-- **Dynamic length:** about 90 seconds.
+- **Frequency:** set break spacing to suit the content length; long-form shows can carry more breaks than short clips.
+- **Structured pods:** a small, fixed number of 30-second slots.
+- **Dynamic pods:** a total duration that buyers fill with 15- and 30-second ads.
 - **Separation:** no two ads from the same advertiser or competing brands in one pod.
 - Then test against completion rates and viewer drop-off.
 

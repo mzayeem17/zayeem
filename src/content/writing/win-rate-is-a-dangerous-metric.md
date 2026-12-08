@@ -4,7 +4,7 @@ description: "A high win rate can mean a partner is buying your inventory cheapl
 category: "Auctions"
 kind: "Field note"
 order: 29
-draft: true
+draft: false
 faq:
   - q: "What is win rate in programmatic advertising?"
     a: "Impressions won divided by bids made. It describes how often a bidder's bids win, not whether those wins earned the publisher good money."
@@ -42,7 +42,7 @@ Win rate jumped by more than half. Revenue from that partner fell 12%, and other
 
 ## Why buyers live with low win rates
 
-DSPs bid on far more impressions than they need and only want the ones that clear their price and performance goals. Under first-price rules they also [shade bids](/writing/first-price-auctions-and-bid-shading/) down toward what usually wins. A win rate of 5–10% on a bidder can be a sign of a healthy, competitive auction.
+DSPs bid on far more impressions than they need and only want the ones that clear their price and performance goals. Under first-price rules they also [shade bids](/writing/first-price-auctions-and-bid-shading/) down toward what usually wins. A single-digit win rate on a bidder can be a sign of a healthy, competitive auction.
 
 ## What to track instead
 

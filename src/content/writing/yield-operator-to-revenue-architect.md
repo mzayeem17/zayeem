@@ -4,7 +4,7 @@ description: "A week-by-week plan for ad ops and yield people who want to move f
 category: "Career"
 kind: "Guide"
 order: 95
-draft: true
+draft: false
 faq:
   - q: "What should an ad ops analyst learn to move into yield strategy?"
     a: "Auction economics (first-price auctions, floors, bid shading), header bidding architecture, the buy side (how DSPs bid), CTV and video, and enough SQL to answer revenue questions yourself."
@@ -42,7 +42,7 @@ Topics: DNS and HTTP basics, first- and third-party cookies, how a browser rende
 
 First-price vs second-price, bid shading, hard and soft floors, dynamic floors, fill-rate maths, CPM vs RPM vs eCPM, take rates, supply path optimisation, and the trade-off between latency and revenue.
 
-Start with: [first-price auctions and bid shading](/writing/first-price-auctions-and-bid-shading/), [target CPM vs hard floor](/writing/target-cpm-vs-hard-floor/), [SPO from the publisher side](/writing/spo-from-the-publisher-side/).
+Start with: [first-price auctions and bid shading](/writing/first-price-auctions-and-bid-shading/), [should you raise or lower the floor?](/writing/floor-adjustment-matrix/), [SPO from the publisher side](/writing/spo-from-the-publisher-side/).
 
 ### 3. The buy side
 
@@ -58,7 +58,7 @@ Start with: [Prebid timeout and partner count](/writing/prebid-timeout-and-partn
 
 CSAI vs SSAI, ad pods, pod vs spot pricing, cost per completed view, FAST channels, AVOD, device platforms, programmatic guaranteed on CTV, measurement gaps and attention metrics. Optionally, programmatic digital out-of-home.
 
-Start with: [CSAI vs SSAI](/writing/csai-vs-ssai/), [CTV ad pods explained](/writing/ctv-ad-pods-explained/), [why CTV fill rate misleads](/writing/ctv-fill-rate-misleads/).
+Start with: [CSAI vs SSAI](/writing/csai-vs-ssai/), [CTV ad pods explained](/writing/ctv-ad-pods-explained/), [the daily CTV supply review](/writing/daily-ctv-supply-review/).
 
 ### 6. Data and AI
 

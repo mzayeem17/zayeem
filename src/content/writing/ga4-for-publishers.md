@@ -4,7 +4,7 @@ description: "The GA4 setup that actually helps yield work: scroll depth, engage
 category: "Analytics"
 kind: "How-to"
 order: 91
-draft: true
+draft: false
 faq:
   - q: "What GA4 events should a publisher track?"
     a: "Page views and engagement come built in. Add scroll depth at several thresholds, clicks on key elements, video plays, and newsletter or subscription sign-ups as key events."

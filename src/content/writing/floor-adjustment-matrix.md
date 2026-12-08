@@ -4,7 +4,7 @@ description: "Read fill, CPM, bid rate and win rate together to decide the next 
 category: "Yield"
 kind: "Field note"
 order: 15
-draft: true
+draft: false
 faq:
   - q: "When should a publisher raise its price floor?"
     a: "When fill is high and CPM is low on the same inventory. Buyers are winning easily at low prices, so there is room to ask for more."
@@ -52,6 +52,6 @@ When onboarding a partner or opening new inventory, I start low and climb:
 
 1. **Reading eCPM alone.** A higher floor almost always raises eCPM. It is revenue per request that tells you whether it paid. See [Before changing a price floor](/writing/before-changing-a-price-floor/).
 2. **Moving several things at once.** If you add a partner and change the floor in the same week, you won't know which did what.
-3. **Ignoring the calendar.** Late December through mid-January, every metric looks bad. Don't "fix" floors upward then. See [how often to update floors](/writing/how-often-to-update-price-floors/).
+3. **Ignoring the calendar.** Late December through mid-January, every metric looks bad. Don't "fix" floors upward then. See [testing a floor change](/writing/testing-a-floor-change/).
 
-Related: [Target CPM or hard floor?](/writing/target-cpm-vs-hard-floor/) · [Testing a floor change](/writing/testing-a-floor-change/)
+Related: [Testing a floor change](/writing/testing-a-floor-change/) · [Optimized floors and bidder-specific floors](/writing/google-optimized-floors-and-adx-multiplier/)

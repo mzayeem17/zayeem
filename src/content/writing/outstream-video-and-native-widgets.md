@@ -4,7 +4,7 @@ description: "An outstream player brings video budgets to text pages; a native w
 category: "Formats"
 kind: "Explainer"
 order: 33
-draft: true
+draft: false
 faq:
   - q: "What is outstream video?"
     a: "A video ad that plays in its own player inside the article, without any video content around it. It usually starts when it scrolls into view and is muted by default."
@@ -34,7 +34,7 @@ Synthetic example: 20 million page views, player on 60% of them, 40% fill, $6 CP
 - **Page speed.** Players are heavy. Load the player lazily.
 - **Reader experience.** Keep it muted; avoid a sticky player combined with a large inline ad, which the [Better Ads Standards](https://support.google.com/webtools/answer/7073774?hl=en) flag.
 - **Cannibalisation.** The player may take attention from the display slot beside it; judge by page RPM.
-- **VAST errors and fill.** Many players fill poorly at first; compare partners with a test. See [choosing a video player with a partner test](/work/video-player-partner-test/).
+- **VAST errors and fill.** Many players fill poorly at first; compare partners with a test.
 
 ## Native widgets
 
@@ -56,7 +56,7 @@ Use scroll depth data for "share reaching the widget"; on many sites only half o
 
 - **Content quality.** Some sponsored content is low quality and can hurt your brand. Use the partner's category controls.
 - **Revenue model.** Per-click deals depend heavily on your audience; compare RPM, not CPC.
-- **Partner fit.** Partners differ widely by region and audience, so test before committing. One switch I worked on [tripled native revenue](/work/switching-native-partners/).
+- **Partner fit.** Partners differ widely by region and audience, so test before committing.
 
 Related: [Ad density, multi-size slots and sticky units](/writing/ad-density-and-multisize/)
 

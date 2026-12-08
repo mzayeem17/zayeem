@@ -4,7 +4,7 @@ description: "Scenario questions on refresh, lazy load, unfilled vs unrendered, 
 category: "Career"
 kind: "Guide"
 order: 94
-draft: true
+draft: false
 faq:
   - q: "What is the difference between unfilled and unrendered impressions?"
     a: "Unfilled means no ad was returned for the request. Unrendered means an ad was returned but never displayed, for example because the reader scrolled away, the slot was hidden or the creative failed to load. In Google Ad Manager, ad requests equal total code served plus unfilled impressions."
@@ -34,7 +34,7 @@ Interviewers care more about steps 3 and 4 than about a "right" answer.
 
 **Usually down, even though impressions rise.** Each visit gets more refreshes, so total impressions go up. But buyers run **frequency caps**, for example one impression per user per hour. The best-paying campaigns use up their caps in the first few impressions, and later refreshes are filled by cheaper demand. Viewability can move either way, so it's not the deciding factor.
 
-**How to check:** split CPM by refresh number (a key-value such as `refresh=0,1,2…`) and compare revenue per visit, not CPM. More on this in [the refresh CPM gap](/work/refresh-cpm-gap/).
+**How to check:** split CPM by refresh number (a key-value such as `refresh=0,1,2…`) and compare revenue per visit, not CPM.
 
 Also check policy: Google Ad Manager expects refreshing inventory to be declared, and Google's guidance is not to refresh more often than every 30 seconds.
 
@@ -128,9 +128,9 @@ Plain key-values can only be used as **filters** in reports. A **custom dimensio
 
 ## What else gets asked?
 
-- Floors: [target CPM vs hard floor](/writing/target-cpm-vs-hard-floor/), [how many pricing rules](/writing/how-many-pricing-rules/)
+- Floors: [should you raise or lower the floor?](/writing/floor-adjustment-matrix/), [testing a floor change](/writing/testing-a-floor-change/)
 - Auctions: [first-price auctions and bid shading](/writing/first-price-auctions-and-bid-shading/), [Prebid vs TAM vs Open Bidding](/writing/prebid-vs-tam-vs-open-bidding/)
 - Data: [SQL for programmatic analysis](/writing/sql-for-programmatic-analysis/)
-- CTV: [why CTV fill rate misleads](/writing/ctv-fill-rate-misleads/)
+- CTV: [CTV ad pods explained](/writing/ctv-ad-pods-explained/), [CSAI vs SSAI](/writing/csai-vs-ssai/)
 
 Sources: [Prebid: send all bids vs top price](https://docs.prebid.org/adops/send-all-vs-top-price.html) · [Google Ad Manager: declare inventory that refreshes](https://support.google.com/admanager/answer/6286179?hl=en)

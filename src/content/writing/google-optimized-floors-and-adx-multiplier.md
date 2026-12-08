@@ -4,7 +4,7 @@ description: "What Google's optimized floor prices do, what they override, and h
 category: "Yield"
 kind: "Explainer"
 order: 14
-draft: true
+draft: false
 faq:
   - q: "What are optimized floor prices in Google Ad Manager?"
     a: "An option in pricing rules that lets Google's model set the floor on each request, aiming to maximise long-term revenue instead of using one fixed price or target."
@@ -51,7 +51,7 @@ For several years unified pricing rules applied one price to all demand, which m
 
 ### When is it risky?
 
-- On thin inventory, where Ad Exchange is often the only bid. Raising its floor there turns impressions into house ads. (I wrote up [a case where the fix went the other way](/work/adx-sole-bidder-pricing-rules/).)
+- On thin inventory, where Ad Exchange is often the only bid. Raising its floor there turns impressions into house ads.
 - In late December and January, when all demand is weak.
 - When it pushes Ad Exchange share down and another partner's CPM drops because competition eased.
 

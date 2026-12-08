@@ -4,7 +4,7 @@ description: "Pre/post analysis versus a true A/B split: how each works, where e
 category: "Yield"
 kind: "Explainer"
 order: 13
-draft: true
+draft: false
 faq:
   - q: "What is the best way to test a new price floor?"
     a: "An A/B split of the same inventory over the same dates, so market swings hit both groups equally. In Google Ad Manager, a manual pricing-rule experiment does this without site changes."
@@ -65,6 +65,6 @@ At least **seven days**, to cover the weekly cycle. I prefer **two weeks** for h
 
 Write the result down even when the test fails. Floor history is the most useful input the next time you set a price.
 
-Related: [Before changing a price floor](/writing/before-changing-a-price-floor/) · [How often to update floors](/writing/how-often-to-update-price-floors/)
+Related: [Before changing a price floor](/writing/before-changing-a-price-floor/) · [Should you raise or lower the floor?](/writing/floor-adjustment-matrix/)
 
 Sources: [Google Ad Manager: manual experiments](https://support.google.com/admanager/answer/9799933) · [Google: pricing rules](https://support.google.com/admanager/answer/9298008?hl=en)

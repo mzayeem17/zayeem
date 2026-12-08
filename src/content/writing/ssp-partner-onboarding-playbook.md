@@ -4,7 +4,7 @@ description: "From the first call to the first two weeks live: what to ask, what
 category: "Partner ops"
 kind: "Playbook"
 order: 80
-draft: true
+draft: false
 faq:
   - q: "What should you ask a new SSP or DSP before integrating?"
     a: "Their business model and formats, strongest regions, expected CPMs and floor sensitivity, payment terms, supported integrations (Prebid, VAST, OpenRTB versions), QPS capacity, compliance tools, and how they handle reporting and discrepancies."

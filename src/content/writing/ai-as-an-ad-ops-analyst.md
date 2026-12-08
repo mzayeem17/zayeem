@@ -4,7 +4,7 @@ description: "Where AI genuinely speeds up yield and ad ops analysis (SQL drafts
 category: "AI"
 kind: "Field note"
 order: 71
-draft: true
+draft: false
 faq:
   - q: "How can AI help ad operations teams?"
     a: "By drafting SQL and report logic, summarising what changed in a dataset, triaging anomalies, drafting partner emails and turning analysis into a first-draft narrative. A person still checks the logic and makes the call."
@@ -39,7 +39,7 @@ faq:
 - **Invented settings**: describing ad server options that don't exist or have been renamed.
 - **Agreeing with you.** Ask it to argue the opposite case before you accept an explanation.
 
-## My rules
+## Ground rules that keep AI honest
 
 1. Every number AI produces is checked against a known total.
 2. AI can suggest a change; a person makes it in the ad server.

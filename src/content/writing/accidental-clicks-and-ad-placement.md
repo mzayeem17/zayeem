@@ -4,7 +4,7 @@ description: "Placing ads beside navigation or pagination raises CTR for a while
 category: "Page experience"
 kind: "Explainer"
 order: 32
-draft: true
+draft: false
 faq:
   - q: "Are ads near navigation buttons allowed?"
     a: "Google's publisher policies warn that placing ads near navigation buttons, menus, links, download buttons or video players can cause accidental clicks, and say publishers may receive a violation even if the layout causes them unintentionally."

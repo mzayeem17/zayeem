@@ -4,7 +4,7 @@ description: "The queries I reach for when revenue moves: CPM calculated correct
 category: "Analysis"
 kind: "How-to"
 order: 70
-draft: true
+draft: false
 faq:
   - q: "How do you calculate CPM correctly in SQL?"
     a: "Sum revenue and impressions first, then divide: SUM(revenue) * 1000 / NULLIF(SUM(impressions), 0). Averaging row-level CPMs gives the wrong answer because it ignores volume."

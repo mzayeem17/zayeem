@@ -4,7 +4,7 @@ description: "Price granularity decides how finely header bids are rounded befor
 category: "Header bidding"
 kind: "Explainer"
 order: 26
-draft: true
+draft: false
 faq:
   - q: "What is price granularity in Prebid?"
     a: "The set of price buckets that header bids are rounded down to before they are passed to the ad server as hb_pb. Each bucket needs a matching line item."
