@@ -95,3 +95,13 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 48 | — | — | — | Skipped: VAST errors on CTV are covered by the OpenAds draft; article 46 has a short error table |
 | 49 | work/video-player-partner-test.md | Case study | (see theme 3) | — |
 | 50 | writing/ctv-transparency-and-walled-gardens.md | Article | None | — |
+
+## Theme 7: demand and partner ops
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 51 | writing/ssp-partner-onboarding-playbook.md | Article | None | Company name and the vendor tools from your onboarding doc are removed |
+| 52 | writing/when-to-add-or-cut-a-demand-partner.md | Article | <5% discrepancy guidance | — |
+| 53 | work/pmp-deals-losing-to-open-auction.md | Case study | None | **Ask:** what was wrong with the targeting, and the revenue change? |
+| 54 | writing/programmatic-vs-direct.md | Article | None | Uses Google's newer "Private Marketplace" wording |
+| 55 | writing/gam-and-admob-mediation.md | Article | None | Generalised from the network SDK guide in your doc; the network isn't named |
