@@ -114,3 +114,11 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 57 | writing/ga4-for-publishers.md | Article | None | Uses "key events" (GA4's current term for conversions) |
 | 58 | writing/checking-cmp-and-consent-mode.md | Article | None | Certified CMP + TCF required for EEA/UK (Jan 2024) and Switzerland (Jul 2024) |
 | 59 | writing/identity-solutions-for-publishers.md | Article | None | Reflects Chrome keeping third-party cookies (Oct 2025). PPID marked as Ad Manager 360 |
+
+## Theme 10: career and interviews
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 63 | writing/ad-ops-interview-questions.md | Article | "IPV dropped 8%" is an illustrative scenario | Two answers from your notes are corrected: Prebid.js is client-side and Prebid Server is server-side; the bid/win formulas are restated. AMP questions are left out because AMP ads are now rare. The generic HR-style Q&A from the doc isn't used. |
+| 64 | writing/yield-operator-to-revenue-architect.md | Article | 1.5–2 h/day, six months; the practice case "CPM +18%, revenue −6%" is illustrative | Framed as your own plan ("the plan I wrote for myself"). Vendor certification list is shortened, and Privacy Sandbox is dropped (retired Oct 2025). |
+| 65 | work/underperforming-inventory-cohorts.md | Case study | None (no figures) | Partner, publisher and contact are anonymised. **Ask:** your doc only has the summary, so the method steps are a reconstruction. Please confirm what you actually did and whether you have a revenue change you can share. |
