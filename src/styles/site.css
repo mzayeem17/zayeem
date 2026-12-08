@@ -121,3 +121,4 @@
   .featured-build{grid-template-columns:1fr}.featured-build-copy{padding:24px}.featured-build-copy h3{font-size:32px}.builds-grid{grid-template-columns:1fr}
   .site-footer nav a{font-size:13px}.site-footer .footer-brand p{font-size:12px}.byline{font-size:13px}.article-dates{font-size:12px;gap:8px 18px}.prose table{font-size:13px}
 }
+.prose .faq{border-top:1px solid var(--rule);margin-top:40px;padding-top:8px}.prose .faq details{border-bottom:1px solid var(--rule)}.prose .faq summary{cursor:pointer;min-height:44px;padding:14px 0;font-weight:500;color:var(--ink)}.prose .faq details p{margin:0 0 16px;font-size:16px;line-height:1.75}

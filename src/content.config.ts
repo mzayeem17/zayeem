@@ -14,6 +14,7 @@ const entry = z.object({
   period: z.string().optional(),
   outcome: z.string().optional(),
   draft: z.boolean().default(false),
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
 });
 
 export const collections = {

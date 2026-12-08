@@ -9,7 +9,9 @@
     "preview": "astro preview",
     "test:sites": "node scripts/check-site.mjs",
     "build:github": "npm run build && node scripts/package-github.mjs && node scripts/check-site.mjs dist-github /zayeem",
-    "test:experiments": "node scripts/check-experiments.mjs"
+    "test:experiments": "node scripts/check-experiments.mjs",
+    "dev:drafts": "SHOW_DRAFTS=1 ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build:drafts": "SHOW_DRAFTS=1 ASTRO_TELEMETRY_DISABLED=1 astro build"
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.2.0",
