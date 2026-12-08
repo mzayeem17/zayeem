@@ -2,6 +2,7 @@
 title: "Identity solutions for publishers: cookies, PPIDs, UID2 and context"
 description: "What each identity option is, what publishers actually control, and how identity affects CPM, now that Chrome is keeping third-party cookies and Privacy Sandbox has been retired."
 category: "Privacy"
+topics: ["General", "Ad ops"]
 kind: "Explainer"
 order: 93
 draft: false

@@ -2,6 +2,7 @@
 title: "From yield operator to revenue architect: a six-month learning plan"
 description: "A week-by-week plan for ad ops and yield people who want to move from running platforms to owning revenue strategy across publisher, SSP, DSP and CTV."
 category: "Career"
+topics: ["General", "CTV"]
 kind: "Guide"
 order: 95
 draft: false

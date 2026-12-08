@@ -2,6 +2,7 @@
 title: "The publisher monetisation audit: a 12-point checklist"
 description: "A repeatable audit you can run on any ad-supported site from the outside: ads.txt, Prebid setup, refresh, lazy loading, layout, ad blocking, consent and page speed, with how to size each opportunity."
 category: "Audits"
+topics: ["Ad ops", "Yield", "Display"]
 kind: "Checklist"
 order: 40
 draft: false

@@ -2,6 +2,7 @@
 title: "What five publisher audits had in common"
 description: "Outside-in monetisation audits of five ad-supported sites, from global news brands to a contest-and-giveaways site, turned up the same handful of problems. Here's the pattern, anonymised."
 category: "Audits"
+topics: ["Ad ops", "Yield", "Display"]
 kind: "Case study"
 order: 20
 draft: true

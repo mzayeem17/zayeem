@@ -2,6 +2,7 @@
 title: "Prebid vs Amazon TAM/UAM vs Open Bidding: what's the difference?"
 description: "Three ways to bring more bidders into a Google Ad Manager auction. Where each auction runs, who you contract with, what you can see, and why most publishers run all three."
 category: "Header bidding"
+topics: ["Display", "GAM", "General"]
 kind: "Explainer"
 order: 20
 draft: false

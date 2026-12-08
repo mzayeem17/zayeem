@@ -2,6 +2,7 @@
 title: "Higher-paying deals were losing to the open auction"
 description: "Ad slots were selling in the open auction at lower CPMs while higher-rate PMP deals sat idle. Fixing deal targeting moved revenue to the deals."
 category: "Ad stack"
+topics: ["Yield", "GAM"]
 kind: "Case study"
 order: 21
 draft: true

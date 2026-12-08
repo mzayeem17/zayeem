@@ -2,6 +2,7 @@
 title: "Finding the TAM requests that never left the page"
 description: "Amazon revenue dropped and it looked like weak demand. The data showed requests weren't reaching Amazon at all."
 category: "Header bidding"
+topics: ["Ad ops", "Display", "GAM"]
 kind: "Case study"
 order: 12
 draft: true

@@ -2,6 +2,7 @@
 title: "When two ad reports disagree"
 description: "Align the counts, isolate the gap, and send an escalation someone can reproduce."
 category: "Campaign operations"
+topics: ["Ad ops", "GAM"]
 kind: "Field note"
 reviewedAt: 2026-12-01
 socialImage: "/images/social/how-i-investigate-ad-discrepancy.webp"

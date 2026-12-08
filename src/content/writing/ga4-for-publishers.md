@@ -2,6 +2,7 @@
 title: "GA4 for publishers: the events that help ad operations"
 description: "The GA4 setup that actually helps yield work: scroll depth, engaged time, key events, click tracking, ad-relevant dimensions, and how to connect it all through Google Tag Manager."
 category: "Analytics"
+topics: ["Ad ops"]
 kind: "How-to"
 order: 91
 draft: false

@@ -2,6 +2,7 @@
 title: "Ad layout changes that raised viewability and impressions per visit"
 description: "Key ad slots were missing from a publisher's templates. Adding them in the right places raised viewability and revenue per visit."
 category: "Page experience"
+topics: ["Yield", "Display"]
 kind: "Case study"
 order: 17
 draft: true

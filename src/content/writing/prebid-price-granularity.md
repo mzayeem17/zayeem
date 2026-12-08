@@ -2,6 +2,7 @@
 title: "Prebid price granularity, explained"
 description: "Price granularity decides how finely header bids are rounded before they reach your ad server. Pick it badly and you round away revenue or drown in line items."
 category: "Header bidding"
+topics: ["Display", "GAM", "Yield"]
 kind: "Explainer"
 order: 26
 draft: false

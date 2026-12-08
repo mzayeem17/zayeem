@@ -2,6 +2,7 @@
 title: "Rebuilding underperforming inventory with targeted cohorts"
 description: "A newly onboarded publisher's first revenue came in under expectations. Grouping ad units into cohorts by how they performed showed where the problems were, and fixing each cohort raised revenue."
 category: "Yield"
+topics: ["Yield", "Display"]
 kind: "Case study"
 order: 22
 draft: true

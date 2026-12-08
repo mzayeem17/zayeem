@@ -2,6 +2,7 @@
 title: "Why SSPs reject a domain, and how to get approved"
 description: "New domains get rejected by demand partners for a short list of reasons: ads.txt, traffic quality, content, geography and size. Fix them before you submit."
 category: "Supply chain"
+topics: ["Ad ops"]
 kind: "How-to"
 order: 42
 draft: false

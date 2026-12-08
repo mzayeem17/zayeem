@@ -2,6 +2,7 @@
 title: "Checking a CMP and consent mode on a live site"
 description: "How to tell whether a site's consent banner is doing its job for advertising: the Google-certified CMP rule, the TCF string, consent mode, and what accepted vs rejected consent does to ads and analytics."
 category: "Privacy"
+topics: ["Ad ops", "GAM"]
 kind: "How-to"
 order: 92
 draft: false

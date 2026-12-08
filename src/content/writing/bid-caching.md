@@ -2,6 +2,7 @@
 title: "Bid caching in Prebid: what it is and what it's worth"
 description: "Bid caching lets a losing header bid compete again on the next refresh of the same slot. When it's appropriate, how to switch it on, and how to estimate the revenue."
 category: "Header bidding"
+topics: ["Yield", "Display"]
 kind: "Explainer"
 order: 25
 draft: false

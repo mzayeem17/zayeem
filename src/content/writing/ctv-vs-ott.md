@@ -2,6 +2,7 @@
 title: "CTV vs OTT: what's the difference?"
 description: "CTV is the screen; OTT is how the content arrives. Clear definitions, how the ad market uses each term, and the device and service types that make up connected TV."
 category: "CTV"
+topics: ["CTV", "General"]
 kind: "Explainer"
 order: 60
 draft: false

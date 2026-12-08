@@ -2,6 +2,7 @@
 title: "When Ad Exchange was the only bidder and still lost"
 description: "On requests where no header bidder showed up, the floor was set for a crowded auction. Giving those requests their own price added about $49k a month."
 category: "Yield"
+topics: ["Yield", "GAM"]
 kind: "Case study"
 order: 11
 draft: true

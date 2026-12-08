@@ -2,6 +2,7 @@
 title: "Are your bidders bidding on the sizes you request?"
 description: "A request-size audit finds sizes with no header-bidding demand and partners returning the wrong size. Here's how to run one in Google Ad Manager."
 category: "Header bidding"
+topics: ["Ad ops", "Display", "GAM"]
 kind: "How-to"
 order: 24
 draft: false

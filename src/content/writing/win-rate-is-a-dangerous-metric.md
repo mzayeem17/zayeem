@@ -2,6 +2,7 @@
 title: "Why win rate is a misleading metric"
 description: "A high win rate can mean a partner is buying your inventory cheaply. A low one can be perfectly healthy. What to read instead."
 category: "Auctions"
+topics: ["Yield"]
 kind: "Field note"
 order: 29
 draft: false

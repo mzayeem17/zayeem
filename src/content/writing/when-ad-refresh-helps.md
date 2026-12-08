@@ -2,6 +2,7 @@
 title: "When does ad refresh actually help?"
 description: "More impressions are only useful if the page earns more without weakening the reading experience."
 category: "Publisher monetization"
+topics: ["Yield", "Display"]
 kind: "Field note"
 reviewedAt: 2026-12-01
 socialImage: "/images/social/when-ad-refresh-helps.webp"

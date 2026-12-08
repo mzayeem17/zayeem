@@ -2,6 +2,7 @@
 title: "Target CPM or hard floor: which should you use?"
 description: "A hard floor protects price; target CPM protects fill. How each behaves, how fast buyers react, and when I pick one over the other."
 category: "Yield"
+topics: ["GAM", "Yield"]
 kind: "Explainer"
 order: 11
 draft: true

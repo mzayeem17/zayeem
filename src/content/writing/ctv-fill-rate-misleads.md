@@ -2,6 +2,7 @@
 title: "Why fill rate misleads in CTV, and what to measure instead"
 description: "Two ad breaks can both be 90% filled and earn very different amounts. In CTV, measure seconds, not slots: revenue per 10,000 seconds requested, plus slot and impression rates per ad request."
 category: "CTV"
+topics: ["CTV", "Yield"]
 kind: "Field note"
 order: 63
 draft: true

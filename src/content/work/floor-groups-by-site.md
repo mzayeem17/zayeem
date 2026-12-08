@@ -2,6 +2,7 @@
 title: "One floor for every site was costing money both ways"
 description: "Grouping a multi-site publisher's sites into three pricing buckets cut house rates where floors were too high and lifted eCPM where they were too low."
 category: "Yield"
+topics: ["Yield", "GAM"]
 kind: "Case study"
 order: 10
 draft: true

@@ -2,6 +2,7 @@
 title: "Building AI workflows for campaign operations"
 description: "Turning recurring trafficking, QA, and reporting tasks into workflows a reviewer can check."
 category: "AI & operations"
+topics: ["Ad ops", "General"]
 kind: "Case study"
 reviewedAt: 2026-12-01
 socialImage: "/images/social/ai-assisted-operations.webp"

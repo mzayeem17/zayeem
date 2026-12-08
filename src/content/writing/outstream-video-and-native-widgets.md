@@ -2,6 +2,7 @@
 title: "Outstream video and native widgets: two extra revenue lines"
 description: "An outstream player brings video budgets to text pages; a native widget at the end of articles fills a slot that display rarely sells well. How each works and how to estimate the revenue."
 category: "Formats"
+topics: ["Video", "Display", "Yield"]
 kind: "Explainer"
 order: 33
 draft: false

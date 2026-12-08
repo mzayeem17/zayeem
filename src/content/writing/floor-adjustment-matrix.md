@@ -2,6 +2,7 @@
 title: "Should you raise or lower the floor? A simple decision matrix"
 description: "Read fill, CPM, bid rate and win rate together to decide the next floor move, by device, format and region."
 category: "Yield"
+topics: ["Yield", "Video"]
 kind: "Field note"
 order: 15
 draft: false

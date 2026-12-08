@@ -5,6 +5,7 @@ const entry = z.object({
   title: z.string(),
   description: z.string(),
   category: z.string(),
+  topics: z.array(z.enum(['Ad ops','Yield','General','GAM','SpringServe','Display','Video','CTV'])).default([]),
   kind: z.string(),
   order: z.number(),
   publishedAt: z.coerce.date().optional(),

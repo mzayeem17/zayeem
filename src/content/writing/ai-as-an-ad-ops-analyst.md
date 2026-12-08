@@ -2,6 +2,7 @@
 title: "Using AI as an ad ops analyst, without letting it decide"
 description: "Where AI genuinely speeds up yield and ad ops analysis (SQL drafts, anomaly triage, first-draft revenue narratives) and the checks that keep it honest."
 category: "AI"
+topics: ["General", "Ad ops"]
 kind: "Field note"
 order: 71
 draft: false

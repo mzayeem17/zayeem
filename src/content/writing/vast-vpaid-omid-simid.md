@@ -2,6 +2,7 @@
 title: "VAST, VPAID, OMID and SIMID in one page"
 description: "The four video ad standards, what each does, which are current, and how they fit together in a modern video ad."
 category: "Video"
+topics: ["Video", "CTV"]
 kind: "Explainer"
 order: 67
 draft: false

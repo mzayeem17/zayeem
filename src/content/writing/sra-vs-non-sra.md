@@ -2,6 +2,7 @@
 title: "SRA or non-SRA in Google Ad Manager?"
 description: "Single Request Architecture sends every slot in one call and guarantees roadblocks. Non-SRA requests slots one by one and pairs better with lazy loading. How to choose, with real viewability data."
 category: "Ad stack"
+topics: ["GAM", "Display"]
 kind: "Explainer"
 order: 22
 draft: true

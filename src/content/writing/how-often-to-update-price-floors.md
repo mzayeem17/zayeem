@@ -2,6 +2,7 @@
 title: "How often should you update price floors?"
 description: "Quarterly, monthly or every two weeks: what each cadence costs in analyst time, what it tends to return, and the two dates at year end you should not miss."
 category: "Yield"
+topics: ["Yield"]
 kind: "Explainer"
 order: 12
 draft: true

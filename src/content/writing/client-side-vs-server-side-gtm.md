@@ -2,6 +2,7 @@
 title: "Client-side vs server-side Google Tag Manager"
 description: "Client-side GTM runs tags in the browser; server-side GTM sends data to your own tagging server first. What each is good for, what server-side really changes, and when publishers need it."
 category: "Analytics"
+topics: ["Ad ops"]
 kind: "Explainer"
 order: 90
 draft: false

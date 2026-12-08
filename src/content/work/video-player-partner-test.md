@@ -2,6 +2,7 @@
 title: "Choosing a video player with a partner test"
 description: "A publisher wanted better video KPIs but wouldn't switch players without evidence. A structured test of several partners found the best player and raised CPM across multiple partners."
 category: "Video"
+topics: ["Yield", "Video"]
 kind: "Case study"
 order: 19
 draft: true

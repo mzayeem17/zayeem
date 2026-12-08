@@ -2,6 +2,7 @@
 title: "Google Open Bidding, answered"
 description: "How Open Bidding gets bids without line items or code on the page, what it costs, what the reports can't tell you, and the setup errors to check first."
 category: "Header bidding"
+topics: ["GAM", "Yield"]
 kind: "FAQ"
 order: 21
 draft: false

@@ -2,6 +2,7 @@
 title: "Supply path optimisation from the publisher's side"
 description: "Buyers cut redundant paths to your inventory. What SPO means for publishers, when trimming partners helps, and when it quietly reduces competition."
 category: "Supply chain"
+topics: ["Ad ops", "Yield"]
 kind: "Explainer"
 order: 43
 draft: false

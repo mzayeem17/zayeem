@@ -2,6 +2,7 @@
 title: "The daily CTV supply review: a morning routine for video ad ops"
 description: "A repeatable before-standup routine for CTV and video supply: the four reports to pull, tags to chase, bundles to block, buyers to scale, and what to bring to the call."
 category: "CTV"
+topics: ["CTV", "Ad ops"]
 kind: "How-to"
 order: 65
 draft: false

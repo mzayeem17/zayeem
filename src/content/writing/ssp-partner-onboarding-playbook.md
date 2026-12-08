@@ -2,6 +2,7 @@
 title: "Onboarding a new SSP or demand partner: a step-by-step playbook"
 description: "From the first call to the first two weeks live: what to ask, what to check in the contract, the Prebid, VAST and OpenRTB integration checklists, and what to monitor once a partner goes live."
 category: "Partner ops"
+topics: ["Ad ops", "Video"]
 kind: "Playbook"
 order: 80
 draft: false

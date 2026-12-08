@@ -2,6 +2,7 @@
 title: "Ad refresh, with the whole page in view"
 description: "A project note on refresh, lazy loading, and the measurements needed to judge the combined work."
 category: "Yield"
+topics: ["Yield", "Display"]
 kind: "Project note"
 reviewedAt: 2026-12-01
 socialImage: "/images/social/ad-refresh.webp"

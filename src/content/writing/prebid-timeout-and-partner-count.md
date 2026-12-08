@@ -2,6 +2,7 @@
 title: "How many Prebid partners, and how long should you wait for them?"
 description: "More bidders and longer timeouts raise revenue up to a point, then cost it. How to find that point on your own site, and the audit signs that you've passed it."
 category: "Header bidding"
+topics: ["Display", "Yield"]
 kind: "Explainer"
 order: 27
 draft: false

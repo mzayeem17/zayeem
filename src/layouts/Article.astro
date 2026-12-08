@@ -1,8 +1,9 @@
 ---
 import Base from './Base.astro';
 import Icon from '../components/Icon.astro';
+import { topicByLabel } from '../lib/topics';
 const { entry, section, headings = [] } = Astro.props;
-const { title, description, category, kind, role, period, outcome, publishedAt, reviewedAt, socialImage, faq } = entry.data;
+const { topics = [], title, description, category, kind, role, period, outcome, publishedAt, reviewedAt, socialImage, faq } = entry.data;
 const collection = section === 'Work' ? 'work' : 'writing';
 const canonical = `https://mzayeem17.github.io/zayeem/${collection}/${entry.id}/`;
 const displayDate = (date: Date) => new Intl.DateTimeFormat('en-GB', { day:'numeric', month:'short', year:'numeric', timeZone:'UTC' }).format(date);
@@ -24,7 +25,7 @@ const allHeadings = faq?.length ? [...headings, { depth:2, slug:'faq', text:'Fre
 <Base title={`${title} | Zayeem`} description={description} active={section} socialImage={socialImage} socialAlt={`${title} · Zayeem`} articleData={articleData}>
   <article class="reading wrap">
     <a class="back-link" href={`/${collection}/`}>Back to {section === 'Work' ? 'case studies' : 'articles'}</a>
-    <header class="article-head"><p class="eyebrow">{category} / {kind}</p><h1>{title}</h1>{section === 'Work' && <p class="lead">{description}</p>}<p class="byline"><a href="/about/">Zayeem</a><span>Yield analysis & ad operations</span></p><p class="article-dates">{publishedAt && <span>Published <time datetime={publishedAt.toISOString()}>{displayDate(publishedAt)}</time></span>}{reviewedAt && <span>Reviewed <time datetime={reviewedAt.toISOString()}>{displayDate(reviewedAt)}</time></span>}</p></header>
+    <header class="article-head"><p class="eyebrow">{category} / {kind}</p><h1>{title}</h1>{section === 'Work' && <p class="lead">{description}</p>}<p class="byline"><a href="/about/">Zayeem</a><span>Yield analysis & ad operations</span></p><p class="article-dates">{publishedAt && <span>Published <time datetime={publishedAt.toISOString()}>{displayDate(publishedAt)}</time></span>}{reviewedAt && <span>Reviewed <time datetime={reviewedAt.toISOString()}>{displayDate(reviewedAt)}</time></span>}</p>{topics.length > 0 && <ul class="topic-tags article-topics" aria-label="Topics">{topics.map((label:string)=>{const t=topicByLabel(label)!;return <li><a href={`/insights/${t.slug}/`}>{label}</a></li>;})}</ul>}</header>
     {role && <dl class="article-meta"><div><dt>My role</dt><dd>{role}</dd></div><div><dt>Role period</dt><dd>{period}</dd></div>{outcome&&<div class="outcome"><dt>Reported outcome</dt><dd>{outcome}</dd></div>}</dl>}
     <div class="article-layout">
       <div><div class="prose"><slot />{faq?.length && <section class="faq" aria-labelledby="faq"><h2 id="faq">Frequently asked questions</h2>{faq.map((item:any)=><details><summary>{item.q}</summary><p>{item.a}</p></details>)}</section>}</div>
