@@ -1,8 +1,8 @@
 ---
 import Icon from './Icon.astro';
 import { getCollection } from 'astro:content';
-const articles = (await getCollection('writing', ({data}) => !data.draft)).sort((a,b) => a.data.order - b.data.order);
-const studies = (await getCollection('work', ({data}) => !data.draft)).sort((a,b) => a.data.order - b.data.order);
+const articles = (await getCollection('writing', ({data}) => (!data.draft || process.env.SHOW_DRAFTS === "1"))).sort((a,b) => a.data.order - b.data.order);
+const studies = (await getCollection('work', ({data}) => (!data.draft || process.env.SHOW_DRAFTS === "1"))).sort((a,b) => a.data.order - b.data.order);
 const interleaved = articles.flatMap((article,index) => [article, studies[index]].filter(Boolean));
 for (const study of studies.slice(articles.length)) interleaved.push(study);
 const featured = ['publisher-yield', 'spendwise'];

@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import ProjectRow from '../../components/ProjectRow.astro';
 import { getCollection } from 'astro:content';
-const work = (await getCollection('work', ({data})=>!data.draft)).sort((a,b)=>a.data.order-b.data.order);
+const work = (await getCollection('work', ({data})=>(!data.draft || process.env.SHOW_DRAFTS === "1"))).sort((a,b)=>a.data.order-b.data.order);
 ---
 <Base title="Case studies | Zayeem" description="Case studies and project notes across publisher yield, CTV, campaign operations, and AI." active="Work">
   <div class="wrap"><header class="page-header"><p class="eyebrow">INSIGHTS / CASE STUDIES</p><h1>Case studies<br />& project notes.</h1><p class="intro">Publisher yield, end-to-end ad operations, and software I’ve built with AI. The problem, my decisions, and what I could verify.</p></header>
