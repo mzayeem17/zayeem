@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-01",
+  "commit": "34898bae19aeeb50081948cee5b08702ce808e5b",
+  "url": "https://mzayeem17.github.io/zayeem/",
+  "run": "https://github.com/mzayeem17/zayeem/actions/runs/46515953808",
+  "verified_files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "6bcc9b77930dce9a0f62848ebb74433f4154ce156e61fc51254da7694796d430"
+    },
+    {
+      "path": "404.html",
+      "status": 200,
+      "sha256": "5675fcbae6aaeac624aae13581d195d807d86841ada9aaca880849c4ae2bfa9e"
+    },
+    {
+      "path": "insights/index.html",
+      "status": 200,
+      "sha256": "48ff822150c358e205b086550556f44fdc63954471e2b673855393490fdea761"
+    },
+    {
+      "path": "contact/index.html",
+      "status": 200,
+      "sha256": "e4b0a744f54c034eabece39efed62ed797c67ad0a53c80f716efa0f3ef64efd3"
+    },
+    {
+      "path": "tools/index.html",
+      "status": 200,
+      "sha256": "61bbf5d0703e838a4401d8d2fcb5094229fb10ac7475d6a42d0d57ede87458fe"
+    },
+    {
+      "path": "lab/index.html",
+      "status": 200,
+      "sha256": "77ff8b19df1f4982dea673444571140903aa479b167c10a3ceb05f773c341bf4"
+    },
+    {
+      "path": "about/index.html",
+      "status": 200,
+      "sha256": "551a746a3cd7f4937a533a13eb796a4c6b178087202864637849e328640e2797"
+    },
+    {
+      "path": "work/index.html",
+      "status": 200,
+      "sha256": "fc2a1bb505fef8113c919a3ebfcc0b892e80bdb6a341c73805e2ed5c76cf7c7b"
+    },
+    {
+      "path": "work/ad-refresh/index.html",
+      "status": 200,
+      "sha256": "b4771a5645cd0bcad9bd91a03867c69ed3b5358f20cf9ebffed31d44a104701b"
+    },
+    {
+      "path": "work/ai-assisted-operations/index.html",
+      "status": 200,
+      "sha256": "8c72d61cb756db1c928ae700da72dbdbb5bc7611528551854c4d40f36be45179"
+    },
+    {
+      "path": "work/publisher-yield/index.html",
+      "status": 200,
+      "sha256": "f81378e47c345d28c05cdfc7a87266ebce8b1c30593636449f16cecb57ae0332"
+    },
+    {
+      "path": "writing/index.html",
+      "status": 200,
+      "sha256": "37d9b9a2cea1d9298c27986f9bc1c6024ea604c6a976e8e8f16a8b8230c631c0"
+    },
+    {
+      "path": "writing/before-changing-a-price-floor/index.html",
+      "status": 200,
+      "sha256": "2ea748269983b6b540404208330217868aafc5ab602535952f0a25451a1dea58"
+    },
+    {
+      "path": "writing/how-i-investigate-ad-discrepancy/index.html",
+      "status": 200,
+      "sha256": "8a8e1d9827061afd30e4dc1ccbaf47eca796cf09e396e5b061250c4035d4f543"
+    },
+    {
+      "path": "writing/when-ad-refresh-helps/index.html",
+      "status": 200,
+      "sha256": "fb5a3ac61f55a0c7b81d05ae7c6143dc1b85a0fcdc6cfe51b71bc39fdf1191a2"
+    },
+    {
+      "path": "resume.pdf",
+      "status": 200,
+      "sha256": "94392652525b6d2dc686a61ab0cd1c475743838b947c7dceb23e26783dc08ccb"
+    },
+    {
+      "path": "images/curiosity-hero.webp",
+      "status": 200,
+      "sha256": "0433893fc363973326ede507d95c3b74eb6ee4e539007af246eeafe2f9a1d03d"
+    },
+    {
+      "path": "_astro/_slug_.CeIr0ruv.css",
+      "status": 200,
+      "sha256": "a2218353dc59462ee24b04daed53e2a10fcc765eae29756ef8265f7b08878261"
+    },
+    {
+      "path": "_astro/PriceExperiment.astro_astro_type_script_index_0_lang.w6LoOHPd.js",
+      "status": 200,
+      "sha256": "0c6a0bf82d9a7586ff12cdf06b4f0072f872b3242e65e0dd32568ff0d3791231"
+    },
+    {
+      "path": "_astro/lab.astro_astro_type_script_index_0_lang.Bre3WesH.js",
+      "status": 200,
+      "sha256": "3fb44407a157302259b4227f35f743fd9b69dbfffd4d42872d22c3a3c9a637eb"
+    },
+    {
+      "path": "_astro/experiments.C-19iIfB.js",
+      "status": 200,
+      "sha256": "d5f07af7fe21bdba6e63b9e80bcd39b54ba031f81906f3cf06a9afa519719ec4"
+    }
+  ]
+}

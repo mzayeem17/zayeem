@@ -1,0 +1,44 @@
+---
+import '@fontsource/dm-sans/400.css';
+import '@fontsource/dm-sans/500.css';
+import '@fontsource/dm-sans/600.css';
+import '@fontsource/dm-sans/700.css';
+import '../styles/site.css';
+import Icon from '../components/Icon.astro';
+import { gmailCompose } from '../lib/contact';
+const { title = 'Zayeem | Curiosity, under the surface.', description = 'Yield analysis and end-to-end ad operations across display, video, and CTV. The work, thinking, and AI projects of Mohttashim Zayeem Chekan.', active = '', home = false, socialImage = '/images/curiosity-hero.webp', socialAlt = 'A publisher page and the ad request beneath the surface.', articleData = null } = Astro.props;
+const insightsActive = ['Insights','Work','Writing','Journal','Articles','Case studies'].includes(active);
+const canonical = `https://mzayeem17.github.io/zayeem${Astro.url.pathname}`;
+---
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="theme-color" content="#f5f8fd" />
+<title>{title}</title><meta name="description" content={description} /><link rel="canonical" href={canonical} /><link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<meta property="og:type" content={articleData ? "article" : "website"} /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={canonical} />
+<meta property="og:image" content={`https://mzayeem17.github.io/zayeem${socialImage}`} /><meta property="og:image:alt" content={socialAlt} /><meta name="twitter:card" content="summary_large_image" />
+{articleData && <script type="application/ld+json" set:html={JSON.stringify(articleData).replace(/</g, "\\u003c")} />}
+</head><body class:list={[{ 'is-home': home }]}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header wrap"><a class="wordmark" href="/" aria-label="Zayeem home">zayeem<span>.</span></a>
+<button class="menu-button" type="button" aria-expanded="false" aria-controls="site-navigation" hidden><span>Menu</span><Icon name="list" /></button>
+<nav id="site-navigation" aria-label="Main navigation">
+<details class="insights-menu"><summary class:list={[{'is-current':insightsActive}]}>Insights <Icon name="caret-down" /></summary><div class="insights-dropdown"><a href="/insights/" aria-current={active==='Insights'?'page':undefined}>All insights</a><a href="/writing/" aria-current={['Journal','Writing','Articles'].includes(active)?'page':undefined}>Articles</a><a href="/work/" aria-current={['Work','Case studies'].includes(active)?'page':undefined}>Case studies</a></div></details>
+<a href="/lab/" aria-current={['Lab','Labs'].includes(active)?'page':undefined}>Labs</a><a href="/about/" aria-current={['About','About me'].includes(active)?'page':undefined}>About me</a><a class="nav-contact" href="/contact/" aria-label="Contact" aria-current={active==='Contact'?'page':undefined}><Icon name="arrow-up-right"/><span class="mobile-contact-label">Contact</span></a></nav></header>
+<main id="main" tabindex="-1"><slot /></main>
+<footer class="site-footer wrap">
+  <div class="footer-brand"><a class="wordmark" href="/" aria-label="Zayeem home">zayeem<span>.</span></a><p>Mohttashim Zayeem Chekan <span>© {new Date().getFullYear()}</span></p></div>
+  <nav aria-label="Footer navigation"><a href="/insights/">Insights</a><a href="/about/">About me</a><a href="/resume.pdf">Résumé <Icon name="arrow-down" /></a><a href="https://www.linkedin.com/in/zayeem17/" target="_blank" rel="noopener noreferrer"><Icon name="linkedin-logo" /> LinkedIn</a><a href="https://github.com/mzayeem17" target="_blank" rel="noopener noreferrer"><Icon name="github-logo" /> GitHub</a><a href={gmailCompose} target="_blank" rel="noopener noreferrer" aria-label="Email Zayeem in Gmail"><Icon name="envelope-simple" /> Email</a></nav>
+</footer>
+<script>
+const button=document.querySelector<HTMLButtonElement>('.menu-button');
+const navigation=document.querySelector<HTMLElement>('#site-navigation');
+const insights=document.querySelector<HTMLDetailsElement>('.insights-menu');
+if(button&&navigation){
+  button.hidden=false; document.documentElement.classList.add('has-js');
+  const close=()=>{button.setAttribute('aria-expanded','false');navigation.classList.remove('is-open');if(insights)insights.open=false;};
+  button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));navigation.classList.toggle('is-open',open);});
+  navigation.addEventListener('click',event=>{if((event.target as Element).closest('a'))close();});
+  document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;if(insights?.open){insights.open=false;insights.querySelector('summary')?.focus();}else if(button.getAttribute('aria-expanded')==='true'){close();button.focus();}});
+  document.addEventListener('click',event=>{if(insights?.open&&!insights.contains(event.target as Node))insights.open=false;});
+  matchMedia('(min-width:761px)').addEventListener('change',close);
+}
+</script></body></html>

@@ -1,8 +1,12 @@
+node_modules/
+.astro/
+dist/
+dist-github/
+qa/
+.openai/
 .DS_Store
 Thumbs.db
-node_modules/
 *.log
 .env*
-__pycache__/
 .vscode/
 .idea/

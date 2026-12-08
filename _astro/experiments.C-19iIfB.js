@@ -1,1 +1,0 @@
-function c(e){const n=1e6*Math.max(0,Math.min(100,Number.isFinite(e)?e:0))/100*2.4/1e3;return{revenue:n,change:Math.round((n/1500-1)*1e3)/10}}function t(e){return{matches:e==="2026-06-30",expected:"2026-06-30",actual:e}}export{t as c,c as p};
