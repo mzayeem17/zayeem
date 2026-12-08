@@ -79,3 +79,19 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 60 | writing/ai-as-an-ad-ops-analyst.md | Article | None | Check the "My rules" section matches how you actually work |
 | 61 | writing/sql-for-programmatic-analysis.md | Article | None | Queries are standard SQL; #9 uses QUALIFY (BigQuery/Snowflake) |
 | 62 | writing/how-llms-are-trained-for-work.md | Article | None | The framework's creators aren't named; links to the public course |
+
+## Theme 6: CTV and video
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 40 | writing/ctv-vs-ott.md | Article | None | Market-size numbers in your doc were from 2023–24 and conflicted with current sources, so I left them out |
+| 41 | writing/csai-vs-ssai.md | Article | None | — |
+| 42 | writing/ctv-ad-pods-explained.md | Article | "Every ~8 minutes, 4×30 s or 90 s" podding guidance from your doc | — |
+| 43 | writing/ctv-fill-rate-misleads.md | Article | Benchmarks: RPS > $1.40, slot rate > 2, impression rate > 1.7 ("on the platforms I worked with") | Strongest original piece in the set. Platform names removed. |
+| 44 | writing/ctv-ad-request-flow-tiers.md | Article | None | Names SpringServe once as an example platform, the way GAM is named. Remove it if you'd rather not. |
+| 45 | writing/daily-ctv-supply-review.md | Article | 200 QPS test cap; 48-hour follow-up | The two company names from your workflow doc are removed |
+| 46 | writing/video-yield-in-google-ad-manager.md | Article | None | — |
+| 47 | writing/vast-vpaid-omid-simid.md | Article | None | — |
+| 48 | — | — | — | Skipped: VAST errors on CTV are covered by the OpenAds draft; article 46 has a short error table |
+| 49 | work/video-player-partner-test.md | Case study | (see theme 3) | — |
+| 50 | writing/ctv-transparency-and-walled-gardens.md | Article | None | — |
