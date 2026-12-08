@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+---
+<Base title="Revenue calculator | Zayeem" description="Explore the relationship between ad requests, fill rate, eCPM, and publisher revenue." active="Lab">
+  <div class="wrap"><header class="page-header"><p class="eyebrow">A practical tool</p><h1>Follow the<br /><em>revenue tradeoff.</em></h1><p class="intro">Change the inputs to explore a scenario. A useful starting point for a question about fill, eCPM, and revenue.</p></header>
+    <section class="archive" aria-label="Revenue calculator"><div class="calculator">
+      <div class="calculator-fields">
+        <div><label for="requests">Ad requests</label><input id="requests" type="number" min="0" step="1" value="1000000" aria-describedby="requests-error"/><span class="field-error" id="requests-error"></span></div>
+        <div><label for="fill">Fill rate (%)</label><input id="fill" type="number" min="0" max="100" step="any" value="75" aria-describedby="fill-error"/><span class="field-error" id="fill-error"></span></div>
+        <div><label for="ecpm">Impression eCPM ($)</label><input id="ecpm" type="number" min="0" step="any" value="2" aria-describedby="ecpm-error"/><span class="field-error" id="ecpm-error"></span></div>
+        <div><label for="views">Page views (optional)</label><input id="views" type="number" min="0" step="1" value="400000" aria-describedby="views-error"/><span class="field-error" id="views-error"></span></div>
+      </div>
+      <div class="calculator-results">
+        <div><p id="impressions-label">Impressions</p><output id="impressions" aria-labelledby="impressions-label" aria-live="off">750,000</output></div>
+        <div><p id="revenue-label">Revenue</p><output id="revenue" aria-labelledby="revenue-label" aria-live="off">$1,500.00</output></div>
+        <div><p id="rpm-label">Page RPM</p><output id="rpm" aria-labelledby="rpm-label" aria-live="off">$3.75</output></div>
+        <div><p id="gain-label">Up to +1 point of fill adds</p><output id="gain" aria-labelledby="gain-label" aria-live="off">$20.00</output></div>
+      </div>
+      <p class="calculator-note" id="calculation-note"></p><p class="sr-only" role="status" id="calculation-status" aria-atomic="true"></p>
+      <noscript><p>Enable JavaScript to update this example with your own inputs.</p></noscript>
+    </div>
+    <p class="formula">Impressions = requests × fill. Revenue = impressions × eCPM ÷ 1,000. Page RPM = revenue ÷ page views × 1,000. The incremental fill estimate caps fill at 100% and assumes impression eCPM stays constant. Use revenue per thousand rendered impressions here. Ad-request eCPM already includes the effect of fill. Inputs stay in your browser.</p>
+    <a class="text-link" href="/writing/before-changing-a-price-floor/">Before changing a price floor <Icon /></a>
+    </section>
+  </div>
+</Base>
+<script>
+  const inputs=['requests','fill','ecpm','views'].map(id=>document.getElementById(id) as HTMLInputElement);
+  const [requests,fill,ecpm,views]=inputs;
+  const money=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+  const number=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+  const messages=['Enter a whole number, 0 or greater.','Enter a fill rate from 0 to 100%.','Enter an eCPM of $0 or more.','Enter a whole number, 0 or greater.'];
+  let announcement:ReturnType<typeof setTimeout>;
+  function update(){
+    const valid=inputs.map((input,i)=>{
+      const ok=input.validity.valid&&(i===3||input.value!=='');
+      input.setAttribute('aria-invalid',String(!ok));
+      document.getElementById(`${input.id}-error`)!.textContent=ok?'':messages[i];
+      return ok;
+    });
+    const fraction=fill.valueAsNumber/100;
+    const impressions=valid[0]&&valid[1]?requests.valueAsNumber*fraction:NaN;
+    const revenue=valid[2]?impressions*ecpm.valueAsNumber/1000:NaN;
+    const rpm=valid[3]&&views.valueAsNumber>0?revenue/views.valueAsNumber*1000:NaN;
+    const gain=valid[0]&&valid[1]&&valid[2]?requests.valueAsNumber*Math.min(.01,1-fraction)*ecpm.valueAsNumber/1000:NaN;
+    const results=[['impressions',impressions,number],['revenue',revenue,money],['rpm',rpm,money],['gain',gain,money]] as const;
+    results.forEach(([id,value,format])=>document.getElementById(id)!.textContent=Number.isFinite(value)?format.format(value):'—');
+    document.getElementById('calculation-note')!.textContent=valid[3]&&!(views.valueAsNumber>0)?'Add page views greater than 0 to calculate page RPM. Revenue and impressions are still available.':'';
+    clearTimeout(announcement);
+    document.getElementById('calculation-status')!.textContent='';
+    announcement=setTimeout(()=>{document.getElementById('calculation-status')!.textContent=valid.every(Boolean)?`Updated estimates. Revenue ${Number.isFinite(revenue)?money.format(revenue):'unavailable'}. Page RPM ${Number.isFinite(rpm)?money.format(rpm):'unavailable'}.`:inputs.filter((_,i)=>!valid[i]).map(input=>document.getElementById(`${input.id}-error`)!.textContent).join(' ');},500);
+  }
+  inputs.forEach(input=>input.addEventListener('input',update));
+  update();
+</script>

@@ -1,0 +1,7 @@
+---
+import Icon from './Icon.astro';
+const {entry,headingLevel=3}=Astro.props;
+const Heading=`h${headingLevel}`;
+const icon=entry.data.category==='AI & operations'?'code':entry.data.category==='Yield'?'chart-line':'browser';
+---
+<a class="project-row" href={`/work/${entry.id}/`}><Icon name={icon}/><div class="project-copy"><p class="eyebrow">{entry.data.category} / {entry.data.kind}</p><Heading>{entry.data.title}</Heading><p>{entry.data.description}</p></div><span class="text-link">Explore the work <Icon /></span></a>

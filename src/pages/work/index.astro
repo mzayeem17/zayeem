@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProjectRow from '../../components/ProjectRow.astro';
+import { getCollection } from 'astro:content';
+const work = (await getCollection('work', ({data})=>!data.draft)).sort((a,b)=>a.data.order-b.data.order);
+---
+<Base title="Case studies | Zayeem" description="Case studies and project notes across publisher yield, CTV, campaign operations, and AI." active="Work">
+  <div class="wrap"><header class="page-header"><p class="eyebrow">INSIGHTS / CASE STUDIES</p><h1>Case studies<br />& project notes.</h1><p class="intro">Publisher yield, end-to-end ad operations, and software I’ve built with AI. The problem, my decisions, and what I could verify.</p></header>
+    <section class="archive" aria-label="Selected work">
+      <div class="filter-bar" role="group" aria-label="Filter selected work">{['All','Yield','CTV','AI & operations'].map((filter,i)=><button type="button" data-filter={filter} aria-pressed={i===0 ? 'true' : 'false'}>{filter}</button>)}</div>
+      <p class="filter-status" role="status" id="filter-status">{work.length + 1} pieces of work</p>
+      <div class="project-list">
+        {work.map(entry=><div data-category={entry.data.category}><ProjectRow entry={entry} headingLevel={2} /></div>)}
+        <article id="ctv" class="work-summary" data-category="CTV"><p class="eyebrow">CTV / Work summary</p><div><h2>Keeping a partner transition moving</h2><p>Client-facing AdOps and Yield lead through a monetization partner transition. The work included Google Ad Manager MCM setup, network configuration, and ad-request URL changes. The CTV partnership operated at approximately $500K monthly scale; this describes the partnership I oversaw, not revenue I created.</p></div></article>
+      </div>
+    </section>
+  </div>
+</Base>
+<script>
+  const filters = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const entries = [...document.querySelectorAll<HTMLElement>('[data-category]')];
+  filters.forEach(button=>button.addEventListener('click',()=>{
+    filters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+    entries.forEach(entry=>entry.hidden=button.dataset.filter!=='All' && entry.dataset.category!==button.dataset.filter);
+    const count=entries.filter(entry=>!entry.hidden).length;
+    document.getElementById('filter-status')!.textContent=`${count} ${count===1?'project':'projects'}`;
+  }));
+</script>

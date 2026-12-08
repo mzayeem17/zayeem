@@ -1,0 +1,22 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const entry = z.object({
+  title: z.string(),
+  description: z.string(),
+  category: z.string(),
+  kind: z.string(),
+  order: z.number(),
+  publishedAt: z.coerce.date().optional(),
+  reviewedAt: z.coerce.date().optional(),
+  socialImage: z.string().optional(),
+  role: z.string().optional(),
+  period: z.string().optional(),
+  outcome: z.string().optional(),
+  draft: z.boolean().default(false),
+});
+
+export const collections = {
+  work: defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/work' }), schema: entry }),
+  writing: defineCollection({ loader: glob({ pattern: '**/*.md', base: './src/content/writing' }), schema: entry }),
+};
