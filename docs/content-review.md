@@ -63,3 +63,19 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 34 | — | — | — | Skipped: ads.txt / sellers.json / schain are already covered by the OpenAds follow-up drafts |
 | 35 | writing/spo-from-the-publisher-side.md | Article | None | Cites a public AdExchanger column (a publisher that cut about 40% of SSPs) |
 | 36 | writing/arbitrage-and-resellers.md | Article | None | Opinion piece; check you agree with the stance |
+
+## Theme 5: reporting
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 37 | — | — | — | Skipped: already published as "When two ad reports disagree" |
+| 38 | writing/partner-reporting-gross-net-timezone.md | Article | None (example synthetic) | — |
+| 39 | writing/revenue-decomposition.md | Article | None (example synthetic) | — |
+
+## Theme 9: AI and analysis (written early because theme 5 links to them)
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 60 | writing/ai-as-an-ad-ops-analyst.md | Article | None | Check the "My rules" section matches how you actually work |
+| 61 | writing/sql-for-programmatic-analysis.md | Article | None | Queries are standard SQL; #9 uses QUALIFY (BigQuery/Snowflake) |
+| 62 | writing/how-llms-are-trained-for-work.md | Article | None | The framework's creators aren't named; links to the public course |
