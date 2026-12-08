@@ -105,3 +105,12 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 53 | work/pmp-deals-losing-to-open-auction.md | Case study | None | **Ask:** what was wrong with the targeting, and the revenue change? |
 | 54 | writing/programmatic-vs-direct.md | Article | None | Uses Google's newer "Private Marketplace" wording |
 | 55 | writing/gam-and-admob-mediation.md | Article | None | Generalised from the network SDK guide in your doc; the network isn't named |
+
+## Theme 8: analytics, consent and identity
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 56 | writing/client-side-vs-server-side-gtm.md | Article | None | — |
+| 57 | writing/ga4-for-publishers.md | Article | None | Uses "key events" (GA4's current term for conversions) |
+| 58 | writing/checking-cmp-and-consent-mode.md | Article | None | Certified CMP + TCF required for EEA/UK (Jan 2024) and Switzerland (Jul 2024) |
+| 59 | writing/identity-solutions-for-publishers.md | Article | None | Reflects Chrome keeping third-party cookies (Oct 2025). PPID marked as Ad Manager 360 |
