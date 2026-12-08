@@ -37,3 +37,17 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 19 | work/modelling-prebid-for-video-publisher.md | Case study | ~$100k / ~$78k per month, +20% / +16%, US +17% / +14%, fill 45→55%, 15–20% unrendered | Publisher described only as "global video streaming publisher". SSP names removed. |
 | 20 | writing/first-price-auctions-and-bid-shading.md | Article | None | — |
 | 21 | writing/win-rate-is-a-dangerous-metric.md | Article | None | — |
+
+## Theme 3: layout, refresh, lazy load
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 22 | writing/lazy-loading-ads.md | Article | Audit example: 800→1,000 px, about $4,600/month per slot (forecast) | Site unnamed |
+| 23 | work/refresh-cpm-gap.md | Case study | None | **Ask:** what exactly was the change (a separate refresh key-value/line items? partner config?) and any CPM numbers? |
+| 24 | work/refresh-interval-test.md | Case study | None | **Ask:** which interval won, and the uplift? |
+| 25 | work/layout-viewability.md | Case study | None | **Ask:** which slots were added, and viewability/IPV before and after? |
+| 26 | writing/ad-density-and-multisize.md | Article | None (sticky example synthetic) | — |
+| 27 | writing/accidental-clicks-and-ad-placement.md | Article | None | **Changed topic.** The doc's "next button" experiment set out to engineer accidental clicks. That breaks Google's placement policy and would hurt your credibility if published, so I wrote a guide on avoiding accidental clicks instead. The experiment isn't mentioned. |
+| 28 | writing/outstream-video-and-native-widgets.md | Article | None (examples synthetic) | — |
+| 29 | work/switching-native-partners.md | Case study | "About 3×" native revenue | Partner names removed |
+| 49 | work/video-player-partner-test.md | Case study | None | Written early because article 28 links to it. **Ask:** any CPM uplift figure? |
