@@ -19,3 +19,21 @@ For each piece: **Numbers to approve** lists every figure taken from your doc. C
 | 6 | writing/google-optimized-floors-and-adx-multiplier.md | Article | None | Mentions the Dec 2025 rename to "pricing rules" and the court timeline; re-check before publishing |
 | 7 | work/adx-sole-bidder-pricing-rules.md | Case study | $49k/month | The doc only had the summary. I wrote the method as "separate rule for requests with no header-bidding key-values". Confirm or correct how it was actually done. |
 | 8 | writing/floor-adjustment-matrix.md | Article | None (tier lists are generic) | — |
+
+## Theme 2: header bidding and auctions
+
+| # | File | Type | Numbers to approve | Other checks |
+|---|---|---|---|---|
+| 9 | writing/prebid-vs-tam-vs-open-bidding.md | Article | None | Amazon's 10% DSP fee is from a third-party source; re-check before publishing |
+| 10 | writing/open-bidding-faq.md | Article | None | — |
+| 11 | writing/sra-vs-non-sra.md | Article | Two-site comparison (7.4% vs 56.9% never in view; $2.80 vs $1.90 CPM; 74% fill). Site names removed. | Your doc said SRA can't be used with lazy load. GPT does support it, but it loads every slot at once, so I wrote it that way. |
+| 12 | writing/reading-tam-0-1-2.md | Article | None (example synthetic) | The 0/1/2 meanings come from your doc. Amazon doesn't document them publicly, so the article tells readers to confirm with APS. |
+| 13 | work/tam-request-drop.md | Case study | None | **Ask:** what was the actual root cause (deploy, consent tool, slot config)? Adding it would make this much stronger. |
+| 14 | writing/request-size-audit.md | Article | None | — |
+| 15 | writing/bid-caching.md | Article | "About 15% CPM uplift from internal data" | — |
+| 16 | writing/prebid-price-granularity.md | Article | None | — |
+| 17 | writing/prebid-timeout-and-partner-count.md | Article | 590 ms timeout and the 8–10 partner advice from an audit (site unnamed) | — |
+| 18 | work/raising-fill-without-lowering-cpm.md | Case study | None stated | **Ask:** what was the Prebid change, and any before/after fill numbers? The doc only had the summary. |
+| 19 | work/modelling-prebid-for-video-publisher.md | Case study | ~$100k / ~$78k per month, +20% / +16%, US +17% / +14%, fill 45→55%, 15–20% unrendered | Publisher described only as "global video streaming publisher". SSP names removed. |
+| 20 | writing/first-price-auctions-and-bid-shading.md | Article | None | — |
+| 21 | writing/win-rate-is-a-dangerous-metric.md | Article | None | — |
