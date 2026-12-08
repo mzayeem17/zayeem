@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+const gh = (repo: string) => `https://github.com/mzayeem17/${repo}`;
+const groups = [
+  {
+    id: 'ask-claude', number: '01', eyebrow: 'MCP SERVERS / ASK CLAUDE', title: 'Ask your ad stack a question.',
+    intro: 'MCP servers and CLIs that let Claude read reporting and answer the questions an ad ops team asks every week. Each one starts read-only.',
+    tools: [
+      { repo: 'openads-gam', name: 'Google Ad Manager', icon: 'chart-line', tag: 'Sell side', text: 'Ask why revenue dropped, whether a campaign will deliver, or what a new floor would do. Covers reporting, trafficking QA, pacing, discrepancies and yield.' },
+      { repo: 'openads-springserve', name: 'SpringServe', icon: 'broadcast', tag: 'Sell side / video', text: 'Ask which demand partners hurt fill, how CTV pods are filling, or why VAST errors are up, across web video and connected TV.' },
+      { repo: 'openads-buyside', name: 'Buy side', icon: 'wallet', tag: 'Media buyers', text: 'Find where programmatic budget is leaking: supply path optimization, DSP pacing, PMP deal troubleshooting and Google Ads waste, from exported reports.' },
+      { repo: 'openads-core', name: 'OpenAds core', icon: 'stack', tag: 'Shared engine', text: 'The engine behind the servers above: a unified data model, guarded writes, a synthetic demo publisher, and shared revenue, discrepancy, floor and reporting analysis.' },
+    ],
+  },
+  {
+    id: 'supply-chain', number: '02', eyebrow: 'SUPPLY CHAIN TRUST', title: 'Check who is allowed to sell.',
+    intro: 'Validators for the files and signals buyers use to decide whether inventory is authorized.',
+    tools: [
+      { repo: 'adstxt-manager', name: 'ads.txt manager', icon: 'check', tag: 'ads.txt / app-ads.txt', text: 'Check, monitor, clean up and build ads.txt and app-ads.txt files, with every line verified against the exchange’s sellers.json.' },
+      { repo: 'schain-validator', name: 'Supply chain validator', icon: 'link-simple', tag: 'OpenRTB schain', text: 'Validate sellers.json and walk an OpenRTB supply chain node by node against sellers.json and ads.txt.' },
+    ],
+  },
+  {
+    id: 'debugging', number: '03', eyebrow: 'DELIVERY DEBUGGING', title: 'See why an ad did or did not show.',
+    intro: 'One tool for the browser and one for mobile apps, both built to produce evidence you can paste into a ticket.',
+    tools: [
+      { repo: 'ad-debugger-extension', name: 'Ad debugger for Chrome', icon: 'browser', tag: 'Chrome extension / TypeScript', text: 'GPT slots, the Prebid auction, consent and page impact in one Chrome side panel, with a debug report for your ticket. Manifest V3.' },
+      { repo: 'inapp-ad-debugger', name: 'In-app ad debugger', icon: 'bug', tag: 'Mobile apps', text: 'Find out why an app’s ads are not earning. Reads a proxy capture (HAR) for SDKs, the mediation waterfall, bids, advertising ID, consent and app-ads.txt.' },
+    ],
+  },
+  {
+    id: 'ad-quality', number: '04', eyebrow: 'VIDEO, CTV & CREATIVE SAFETY', title: 'Check the ad itself.',
+    intro: 'Video tags fail quietly, several wrappers deep, and a bad creative can redirect users. One tool names the break in a VAST chain; the other shows what a creative does before it runs.',
+    tools: [
+      { repo: 'vast-inspector', name: 'VAST inspector', icon: 'television', tag: 'VAST 2.0 to 4.4 / VMAP / CTV', text: 'Find out why a video ad will not play. Follows wrapper chains and validates VAST and VMAP, including SSAI readiness, macros and error codes.' },
+      { repo: 'creative-safety-scanner', name: 'Creative safety scanner', icon: 'shield-check', tag: 'Ad quality / malvertising', text: 'Runs an ad creative in a sandboxed browser, records what it does, flags redirects and heavy behavior, and outputs a block list for Google Ad Manager or SpringServe.' },
+    ],
+  },
+];
+const total = groups.reduce((sum, group) => sum + group.tools.length, 0);
+---
+<Base title="Open source | Zayeem" active="Open source" description="OpenAds: open-source ad ops tools by Zayeem. MCP servers for Google Ad Manager, SpringServe and buy-side work, plus validators and debuggers for ads.txt, supply chains, VAST and creatives.">
+<div class="wrap">
+<header class="page-header lab-header"><p class="eyebrow">OPEN SOURCE / OPENADS</p><h1>Ad ops knowledge,<br />as tools you can run.</h1><p class="intro">OpenAds is a set of {total} open-source tools I built for the problems I meet in ad operations and yield. Most also run as MCP servers, so Claude can use them to answer ad ops questions with real checks behind the answer.</p><div class="hero-actions" style="margin-top:25px"><a class="button" href="https://github.com/mzayeem17" target="_blank" rel="noopener noreferrer">All repositories <Icon name="github-logo" /></a><a class="text-link" href="#ask-claude">Browse by job <Icon name="arrow-down" /></a></div></header>
+<section class="oss-principles" aria-labelledby="principles-heading"><h2 id="principles-heading" class="sr-only">How the tools are built</h2>
+<div><p class="eyebrow">SAFE BY DEFAULT</p><p>The ad server tools start read-only. A change needs a preview first, then an explicit confirmation.</p></div>
+<div><p class="eyebrow">TRY IT WITHOUT AN ACCOUNT</p><p>A demo mode runs on a synthetic publisher, so you can see the answers without connecting real data.</p></div>
+<div><p class="eyebrow">CLI, PYTHON OR CLAUDE</p><p>Each tool works from the command line or as a library, and most also ship an MCP server for Claude.</p></div>
+<div><p class="eyebrow">MIT LICENSED</p><p>Free to use, read and change. Issues and pull requests are welcome on GitHub.</p></div>
+</section>
+{groups.map(group => (
+<section class="oss-group" id={group.id} aria-labelledby={`${group.id}-heading`}>
+<div class="lab-card-heading"><div><p class="eyebrow"><span>{group.number}</span> / {group.eyebrow}</p><h2 id={`${group.id}-heading`}>{group.title}</h2></div><p>{group.intro}</p></div>
+<div class="builds-grid">
+{group.tools.map(tool => (
+<article class="build-card"><div class="build-card-top"><Icon name={tool.icon} /><span class="build-status">MIT · Public code</span></div><p class="eyebrow">{tool.tag.toUpperCase()}</p><h3>{tool.name}</h3><p>{tool.text}</p><a class="text-link" href={gh(tool.repo)} target="_blank" rel="noopener noreferrer">{tool.repo} on GitHub <Icon name="github-logo" /></a></article>
+))}
+</div>
+</section>
+))}
+<section class="lab-card lab-tools-row" aria-labelledby="more-heading"><div><p class="eyebrow">BEYOND AD TECH</p><h2 id="more-heading">More things I’m building.</h2><p>Video automation, AI workflows and a personal finance prototype live in Labs.</p></div><a class="button secondary" href="/lab/">Visit Labs <Icon /></a></section>
+</div>
+</Base>

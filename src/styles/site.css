@@ -121,3 +121,8 @@
   .featured-build{grid-template-columns:1fr}.featured-build-copy{padding:24px}.featured-build-copy h3{font-size:32px}.builds-grid{grid-template-columns:1fr}
   .site-footer nav a{font-size:13px}.site-footer .footer-brand p{font-size:12px}.byline{font-size:13px}.article-dates{font-size:12px;gap:8px 18px}.prose table{font-size:13px}
 }
+.oss-principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;border-block:1px solid var(--rule);padding:32px 0;margin-bottom:70px}.oss-principles .eyebrow{color:var(--blue);margin-bottom:10px}.oss-principles p:not(.eyebrow){font-size:15px;color:var(--muted);line-height:1.65}.oss-group{padding:0 0 75px;scroll-margin-top:24px}.oss-group .builds-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.oss-group .build-card>.text-link{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:1100px){.oss-principles{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.oss-principles{grid-template-columns:1fr;gap:22px;margin-bottom:50px}.oss-group{padding-bottom:50px}.oss-group .builds-grid{grid-template-columns:1fr}.oss-group .lab-card-heading{grid-template-columns:1fr;gap:15px}}
+.oss-lab-row{border-bottom:1px solid var(--rule);margin-bottom:45px}
+.lab-invitation .lab-all-link+.lab-all-link{margin-left:0;display:flex;width:fit-content;margin-top:4px}
