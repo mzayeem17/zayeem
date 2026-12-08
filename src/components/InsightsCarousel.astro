@@ -10,9 +10,9 @@ const entries = [...featured.map(id => studies.find(entry => entry.id === id)).f
 const visuals = {
   'spendwise': { top: 'BUILT WITH CODEX', main: 'One purchase. Not six.', bottom: 'A working local prototype', icon: 'wallet' },
   'before-changing-a-price-floor': { top: 'A WORKED EXAMPLE', main: '62.5%', bottom: 'Break-even fill · illustrative', icon: 'chart-line' },
-  'publisher-yield': { top: 'PUBLISHER MONETIZATION', main: 'Pricing. Demand. Delivery.', bottom: 'The work across two portfolios', icon: 'broadcast' },
+  'publisher-yield': { top: 'PUBLISHER MONETIZATION', main: '20%+', bottom: 'Enterprise publisher revenue growth · reported', icon: 'broadcast' },
   'when-ad-refresh-helps': { top: 'AD REFRESH', main: 'What does the page earn?', bottom: 'Revenue per page view', icon: 'browser' },
-  'ai-assisted-operations': { top: 'AI IN OPERATIONS', main: 'Trafficking. QA. Reporting.', bottom: 'Building with Claude Code', icon: 'code' },
+  'ai-assisted-operations': { top: 'AI IN OPERATIONS', main: '~30%', bottom: 'Less task time for workflow users · reported', icon: 'code' },
   'how-i-investigate-ad-discrepancy': { top: 'CAMPAIGN OPERATIONS', main: 'Where do the counts diverge?', bottom: 'A diagnostic walkthrough', icon: 'stack' },
   'ad-refresh': { top: 'PUBLISHER YIELD', main: 'More impressions. Then what?', bottom: 'A project note on refresh', icon: 'browser' },
 };
@@ -32,7 +32,7 @@ const visuals = {
           const visual = visuals[entry.id] ?? { top: entry.data.category, main: article ? 'An article from the work.' : 'A closer look at the work.', bottom: '', icon: 'browser' };
           return <article class:list={['insight-slide', { 'case-slide': !article }]} role="group" aria-roledescription="slide" aria-label={`${index+1} of ${entries.length}`}>
             <a href={`/${article ? 'writing' : 'work'}/${entry.id}/`}>
-              <div class:list={["insight-art", {"insight-number":entry.id === "before-changing-a-price-floor"}]} aria-hidden="true"><span class="eyebrow">{visual.top}</span><strong>{visual.main}</strong><span class="art-caption">{visual.bottom}<Icon name={visual.icon} /></span></div>
+              <div class:list={["insight-art", {"insight-number":/^[~0-9]/.test(visual.main)}]} aria-hidden="true"><span class="eyebrow">{visual.top}</span><strong>{visual.main}</strong><span class="art-caption">{visual.bottom}<Icon name={visual.icon} /></span></div>
               <div class="insight-copy"><p class="eyebrow">{article ? 'Article' : entry.data.kind} / {entry.data.category}</p><h3>{entry.data.title}</h3><p>{entry.data.description}</p><span class="text-link">{article ? 'Read article' : entry.data.kind === 'Case study' ? 'Read case study' : 'Read project note'} <Icon /></span></div>
             </a>
           </article>;

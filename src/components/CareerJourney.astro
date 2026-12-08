@@ -1,22 +1,23 @@
 ---
 import Icon from './Icon.astro';
 const milestones = [
-  { year: '2016–20', title: 'Engineering', place: 'Jamia Hamdard', detail: 'B.Tech · Electronics & Communication', icon: 'graduation-cap' },
-  { year: '2020–22', title: 'Technical engineering', place: 'M/S Nundresh Agro Products', detail: 'Technical Engineer', icon: 'wrench' },
+  { year: '2016–2020', title: 'Engineering', place: 'Jamia Hamdard', detail: 'B.Tech · Electronics & Communication', icon: 'graduation-cap' },
+  { year: '2020–2022', title: 'Technical engineering', place: 'M/S Nundresh Agro Products', detail: 'Technical Engineer', icon: 'wrench' },
   { year: '2022', title: 'Campaign delivery', place: 'DataBeat', detail: 'Associate Trainee → Analyst', icon: 'circuitry' },
   { year: '2023', title: 'Account ownership', place: 'DataBeat', detail: 'Senior Analyst / Account Manager', icon: 'chart-line' },
-  { year: '2024', title: 'Team leadership', place: 'DataBeat', detail: 'Team Lead', icon: 'users-three' },
+  { year: '2024', title: 'First team lead role', place: 'DataBeat', detail: 'Team Lead · 3 enterprise accounts', icon: 'users-three' },
   { year: '2025', title: 'Yield analysis', place: 'Z1 Tech · VDO.ai', detail: 'Associate Manager, AdOps & Yield', icon: 'broadcast' },
-  { year: '2026', title: 'Yield & AdOps', place: 'DataBeat · Now', detail: 'Team leadership · CTV · AI', icon: 'code' },
+  { year: '2026', title: 'Back to DataBeat', place: 'DataBeat · Now', detail: 'Team Lead, AdOps & Yield · CTV · AI', icon: 'code' },
 ];
 ---
 <section class="career-section wrap" id="my-journey" aria-labelledby="career-heading">
   <div class="section-heading"><div><p class="eyebrow"><span>01</span> / MY JOURNEY</p><h2 id="career-heading">Engineering first.<br />Ad tech next.</h2></div><a class="text-link" href="/about/">More about me <Icon /></a></div>
   <ol class="career-route" aria-label="Education and career milestones">
     {milestones.map((milestone, index) => <li class:list={[{ current: index === milestones.length - 1 }]}>
-      <p class="career-year">{milestone.year}<span>{index === milestones.length - 1 ? 'PRESENT' : `0${index + 1}`}</span></p>
+      <p class="career-year">{milestone.year}<span class="career-step" aria-hidden="true" data-step={index === milestones.length - 1 ? 'PRESENT' : `0${index + 1}`}></span></p>
       <div class="career-station"><span class="career-icon"><Icon name={milestone.icon} /></span><Icon name="arrow-right" /></div>
       <h3>{milestone.title}</h3><p class="career-place">{milestone.place}</p><p class="career-detail">{milestone.detail}</p>
     </li>)}
   </ol>
 </section>
+<style>.career-step::before{content:attr(data-step)}</style>
