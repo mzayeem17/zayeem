@@ -5,6 +5,7 @@ category: "CTV"
 topics: ["CTV", "Video", "SpringServe", "Ad ops"]
 kind: "Explainer"
 order: 64
+featured: 5
 draft: false
 faq:
   - q: "How does a CTV ad request work?"

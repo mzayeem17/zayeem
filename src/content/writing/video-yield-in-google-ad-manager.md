@@ -5,6 +5,7 @@ category: "Video"
 topics: ["Video", "GAM", "Yield"]
 kind: "Explainer"
 order: 66
+featured: 6
 draft: false
 faq:
   - q: "What are video ad rules in Google Ad Manager?"

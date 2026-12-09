@@ -3,10 +3,14 @@ import Icon from './Icon.astro';
 import { getCollection } from 'astro:content';
 const articles = (await getCollection('writing', ({data}) => (!data.draft || process.env.SHOW_DRAFTS === "1"))).sort((a,b) => a.data.order - b.data.order);
 const studies = (await getCollection('work', ({data}) => (!data.draft || process.env.SHOW_DRAFTS === "1"))).sort((a,b) => a.data.order - b.data.order);
-const interleaved = articles.flatMap((article,index) => [article, studies[index]].filter(Boolean));
-for (const study of studies.slice(articles.length)) interleaved.push(study);
+// Lead with the strongest work: two featured case studies, then the flagship articles
+// (frontmatter `featured`) interleaved with the remaining live case studies.
+const flagship = articles.filter(entry => entry.data.featured).sort((a,b) => a.data.featured - b.data.featured);
 const featured = ['publisher-yield', 'spendwise'];
-const entries = [...featured.map(id => studies.find(entry => entry.id === id)).filter(Boolean), ...interleaved.filter(entry => !featured.includes(entry.id))];
+const otherStudies = studies.filter(entry => !featured.includes(entry.id));
+const interleaved = flagship.flatMap((article,index) => [article, otherStudies[index]].filter(Boolean));
+for (const study of otherStudies.slice(flagship.length)) interleaved.push(study);
+const entries = [...featured.map(id => studies.find(entry => entry.id === id)).filter(Boolean), ...interleaved];
 const visuals = {
   'spendwise': { top: 'BUILT WITH CODEX', main: 'One purchase. Not six.', bottom: 'A working local prototype', icon: 'wallet' },
   'before-changing-a-price-floor': { top: 'A WORKED EXAMPLE', main: '62.5%', bottom: 'Break-even fill · illustrative', icon: 'chart-line' },
@@ -14,6 +18,15 @@ const visuals = {
   'when-ad-refresh-helps': { top: 'AD REFRESH', main: 'What does the page earn?', bottom: 'Revenue per page view', icon: 'browser' },
   'ai-assisted-operations': { top: 'AI IN OPERATIONS', main: 'Trafficking. QA. Reporting.', bottom: 'Building with Claude Code', icon: 'code' },
   'how-i-investigate-ad-discrepancy': { top: 'CAMPAIGN OPERATIONS', main: 'Where do the counts diverge?', bottom: 'A diagnostic walkthrough', icon: 'stack' },
+  'publisher-monetisation-audit-checklist': { top: 'THE AUDIT', main: '12 checks.', bottom: 'Find and size the revenue gaps', icon: 'check' },
+  'revenue-decomposition': { top: 'REPORTING', main: 'CPM up. Revenue down.', bottom: 'Requests × fill × CPM', icon: 'chart-line' },
+  'testing-a-floor-change': { top: 'PRICE FLOORS', main: 'Test it. Then trust it.', bottom: 'Pre/post vs A/B, and how long to run', icon: 'sliders' },
+  'prebid-vs-tam-vs-open-bidding': { top: 'HEADER BIDDING', main: 'Three auctions. One page.', bottom: 'Prebid · TAM · Open Bidding', icon: 'squares-four' },
+  'ctv-ad-request-flow-tiers': { top: 'CONNECTED TV', main: 'Follow one CTV request.', bottom: 'From player to demand', icon: 'television' },
+  'video-yield-in-google-ad-manager': { top: 'VIDEO YIELD', main: 'Rules. Pods. Floors.', bottom: 'Inside Google Ad Manager', icon: 'play-circle' },
+  'daily-ctv-supply-review': { top: 'CTV OPERATIONS', main: 'The morning review.', bottom: 'A daily routine for video supply', icon: 'broadcast' },
+  'ssp-partner-onboarding-playbook': { top: 'DEMAND PARTNERS', main: 'Onboard without surprises.', bottom: 'A step-by-step playbook', icon: 'users-three' },
+  'ai-as-an-ad-ops-analyst': { top: 'AI IN AD OPS', main: 'AI drafts. I decide.', bottom: 'Prompts, pitfalls and ground rules', icon: 'circuitry' },
   'ad-refresh': { top: 'PUBLISHER YIELD', main: 'More impressions. Then what?', bottom: 'A project note on refresh', icon: 'browser' },
 };
 ---

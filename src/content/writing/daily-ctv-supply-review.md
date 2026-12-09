@@ -5,6 +5,7 @@ category: "CTV"
 topics: ["CTV", "Ad ops"]
 kind: "How-to"
 order: 65
+featured: 7
 draft: false
 faq:
   - q: "What should a CTV ad ops team check every day?"

@@ -5,6 +5,7 @@ category: "Partner ops"
 topics: ["Ad ops", "Video"]
 kind: "Playbook"
 order: 80
+featured: 8
 draft: false
 faq:
   - q: "What should you ask a new SSP or DSP before integrating?"

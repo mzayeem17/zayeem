@@ -14,6 +14,7 @@ const entry = z.object({
   role: z.string().optional(),
   period: z.string().optional(),
   outcome: z.string().optional(),
+  featured: z.number().optional(),
   draft: z.boolean().default(false),
   faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
 });

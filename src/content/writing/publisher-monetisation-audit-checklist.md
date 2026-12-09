@@ -5,6 +5,7 @@ category: "Audits"
 topics: ["Ad ops", "Yield", "Display"]
 kind: "Checklist"
 order: 40
+featured: 1
 draft: false
 faq:
   - q: "What is a publisher monetisation audit?"

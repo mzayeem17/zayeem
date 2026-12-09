@@ -5,6 +5,7 @@ category: "Reporting"
 topics: ["Yield", "Ad ops"]
 kind: "Explainer"
 order: 51
+featured: 2
 draft: false
 faq:
   - q: "How can CPM increase while revenue decreases?"

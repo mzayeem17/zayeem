@@ -5,6 +5,7 @@ category: "AI"
 topics: ["General", "Ad ops"]
 kind: "Field note"
 order: 71
+featured: 9
 draft: false
 faq:
   - q: "How can AI help ad operations teams?"
