@@ -6,7 +6,7 @@ import '@fontsource/dm-sans/700.css';
 import '../styles/site.css';
 import Icon from '../components/Icon.astro';
 import { gmailCompose } from '../lib/contact';
-const { title = 'Zayeem | Curiosity, under the surface.', description = 'Yield analysis and end-to-end ad operations across display, video, and CTV. The work, thinking, and AI projects of Mohttashim Zayeem Chekan.', active = '', home = false, socialImage = '/images/curiosity-hero.webp', socialAlt = 'A publisher page and the ad request beneath the surface.', articleData = null } = Astro.props;
+const { title = 'Zayeem | I grow publisher ad revenue.', description = 'Mohttashim Zayeem Chekan grows publisher ad revenue across web, video and CTV: 20%+ enterprise revenue growth and ~30% less task time with AI workflows.', active = '', home = false, socialImage = '/images/social/home.webp', socialAlt = 'I grow publisher ad revenue. 20%+ enterprise publisher revenue growth. About 30% less task time with AI workflows.', articleData = null } = Astro.props;
 const insightsActive = ['Insights','Work','Writing','Journal','Articles','Case studies'].includes(active);
 const canonical = `https://mzayeem17.github.io/zayeem${Astro.url.pathname}`;
 ---
@@ -15,6 +15,7 @@ const canonical = `https://mzayeem17.github.io/zayeem${Astro.url.pathname}`;
 <title>{title}</title><meta name="description" content={description} /><link rel="canonical" href={canonical} /><link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <meta property="og:type" content={articleData ? "article" : "website"} /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={canonical} />
 <meta property="og:image" content={`https://mzayeem17.github.io/zayeem${socialImage}`} /><meta property="og:image:alt" content={socialAlt} /><meta name="twitter:card" content="summary_large_image" />
+{home && <script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"Mohttashim Zayeem Chekan","alternateName":"Zayeem","jobTitle":"Ad Operations & Yield","description":"Grows publisher ad revenue across web, video and CTV, and builds AI workflows for ad operations.","knowsAbout":["Ad operations","Yield optimisation","Google Ad Manager","Prebid","Connected TV advertising","Video advertising","AI workflows"],"url":"https://mzayeem17.github.io/zayeem/","sameAs":["https://www.linkedin.com/in/zayeem17/","https://github.com/mzayeem17"]})} />}
 {articleData && <script type="application/ld+json" set:html={JSON.stringify(articleData).replace(/</g, "\\u003c")} />}
 </head><body class:list={[{ 'is-home': home }]}>
 <a class="skip" href="#main">Skip to content</a>
