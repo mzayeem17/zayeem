@@ -5,6 +5,7 @@ category: "Yield"
 topics: ["Yield", "GAM"]
 kind: "Explainer"
 order: 13
+featured: 3
 draft: false
 faq:
   - q: "What is the best way to test a new price floor?"

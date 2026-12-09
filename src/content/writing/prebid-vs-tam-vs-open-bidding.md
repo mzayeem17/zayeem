@@ -5,6 +5,7 @@ category: "Header bidding"
 topics: ["Display", "GAM", "General"]
 kind: "Explainer"
 order: 20
+featured: 4
 draft: false
 faq:
   - q: "What is the difference between Prebid and Open Bidding?"
